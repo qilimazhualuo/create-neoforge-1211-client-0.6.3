@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.6.13-client",
+  "versionId": "0.6.14-client",
   "name": "整合包1.21.1",
-  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）；含 Coastal Waves、Create Structures Arise/Rustic、Mobs TACZ；补 NeuroLib（Mobs TACZ 前置）；含 Create Tracks+ 履带（车轮用航空学）；含文礼 Civillis；含 Mouse Tweaks（拖拽转移）；含 Open Together 连开门。",
+  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）；含 Coastal Waves、Create Structures Arise/Rustic、Mobs TACZ；补 NeuroLib（Mobs TACZ 前置）；含 Create Tracks+ 履带（车轮用航空学）；含文礼 Civillis；含 Mouse Tweaks（拖拽转移）；含 Open Together 连开门；补回 Jade 准星信息。",
   "dependencies": {
     "minecraft": "1.21.1",
     "neoforge": "21.1.265"
@@ -800,6 +800,17 @@
         "https://cdn.modrinth.com/data/ssyvO6WG/versions/804hl1hL/OpenTogether-v21.1.2-mc1.21.1-NeoForge.jar"
       ],
       "fileSize": 60192
+    },
+    {
+      "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+      "hashes": {
+        "sha1": "88ee316e68900080b017f60c12162e2731924cf8",
+        "sha512": "dad9755dce8d85d914fc4df2baa0211f13e5839a71c1925fdd01f69081a95e30a2934e6273f8b01f0169adebe7a9dae57a8d904de0c4cb36dc17369bb474f0f2"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar"
+      ],
+      "fileSize": 726853
     }
   ],
   "overrides": "overrides"
