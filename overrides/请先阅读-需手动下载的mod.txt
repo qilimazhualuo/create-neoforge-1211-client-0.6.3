@@ -1,2 +1,4 @@
 CurseForge 独占 mod 已纳入自动下载清单，一般无需再手动补。
-生成时间: 2026-11-27 21:53
+生成时间: 2026-11-29 11:07
+本次追加：JEI(+MezzConfig)、土豆大炮扩展/附魔修复、TaCZ+炮塔、Always Eat、
+Inventory Sort-NF、Resizeable Subtitles；Banded World 覆盖 jar 更新到 0.2.42。

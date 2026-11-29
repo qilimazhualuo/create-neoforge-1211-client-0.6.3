@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.6.3-client-utils",
+  "versionId": "0.6.4-client",
   "name": "整合包1.21.1",
-  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包",
+  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等。",
   "dependencies": {
     "minecraft": "1.21.1",
     "neoforge": "21.1.265"
@@ -382,6 +382,105 @@
         "https://cdn.modrinth.com/data/WMDesFsZ/versions/BKOiydts/IMBlocker-5.6.2.1-neoforge%2B1.20.6-1.21.8.jar"
       ],
       "fileSize": 225646
+    },
+    {
+      "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+      "hashes": {
+        "sha1": "2382e29c9a0f44d4f4b9baa4cb3f6a356e048e60",
+        "sha512": "e3576344d96b4734d35c7ceb969020ef728a666b771fb6da0465d08d940daff3c48352f6f3ca989edbe7fff57737d2fea4621f6422e858f95efe9fa70b46dfb2"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
+      ],
+      "fileSize": 347249
+    },
+    {
+      "path": "mods/jei-1.21.1-neoforge-19.64.0.455.jar",
+      "hashes": {
+        "sha1": "f6d6fc08d54c40752926b570a2220471e8c45c1a",
+        "sha512": "fdd02e57ce4dcf20b69860a5ace1b97d9a771486241179cf9edfe71e30c69bb4003b046d0cce8d8c4913b9689f1d8b04cf0542b0b04a6cf0b3b0465f3bb11702"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/u6dRKJwZ/versions/iv3KiVkE/jei-1.21.1-neoforge-19.64.0.455.jar"
+      ],
+      "fileSize": 2375741
+    },
+    {
+      "path": "mods/create_expanded_potato_cannon-1.0.0.jar",
+      "hashes": {
+        "sha1": "acd9fad1c263e059a3ef4a3fa8c8e03cc2368bd8",
+        "sha512": "adf01f0daee433116fac48a8138da4ace986113487431001c1be200ad379df132ea4e9c39a7196519ced725e64fca13f6d8f9a6717317bccbfe3776dce33858a"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/IS3mRvvU/versions/3pxzvDnh/create_expanded_potato_cannon-1.0.0.jar"
+      ],
+      "fileSize": 19552
+    },
+    {
+      "path": "mods/createpotatocannonenchantfix-1.0.0.jar",
+      "hashes": {
+        "sha1": "c3856314dde4ffa50af4cb98588b13c624f8f0a3",
+        "sha512": "51de45713871359e164b4d11852f03887c577b72a481a49d46475ce45561cd8d1ba2f3b05bf5ea976b1dead1ad0bfcb291f8a3605efa6d24c528a2ca5ea4bf02"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/hYcZQQ6n/versions/RCWbG0wX/createpotatocannonenchantfix-1.0.0.jar"
+      ],
+      "fileSize": 285997
+    },
+    {
+      "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix.jar",
+      "hashes": {
+        "sha1": "760cfbbd52783213567d4d7b167caafd1654854b",
+        "sha512": "cd14c1a2711164353c400e620459ca82f3f890e641789e79fa3710eea727973b36a09ec7330652fd52cf92664c7bd867e3df49fadb390da052df0c136b658349"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/SzzJttH8/versions/tJiZL0He/tacz-neoforge-1.21.1-1.2.0-hotfix.jar"
+      ],
+      "fileSize": 68558038
+    },
+    {
+      "path": "mods/tacz_turrets-neoforge-4.4.1-1.21.1.jar",
+      "hashes": {
+        "sha1": "8473406148a54804a1379460998fddfdf40f874e",
+        "sha512": "3af013d68343d6660ab3ab0f4aaf3575bb6e173ff1f12a9ebe56bb1a84e41fdaf6986cd137df55a4a0d0bdfada1b02d3547371cb42b17856ba311bf61aad2dae"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/8k8SjeJB/versions/twlB19oV/tacz_turrets-neoforge-4.4.1-1.21.1.jar"
+      ],
+      "fileSize": 1685204
+    },
+    {
+      "path": "mods/AlwaysEat-neoforge-1.0.0.jar",
+      "hashes": {
+        "sha1": "5948137fed00d7bf3fe688e1aecc310b4fa5aaf7",
+        "sha512": "7793bb497f0acfbc1eb3e5d4748036b52c5673e1db5ba736841bb2d8395cc78de52bfdc61fd6155524d36f2e402b260dd85e23b61382981adee49917987f30a8"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/yasvseig/versions/8qtPbGnq/AlwaysEat-neoforge-1.0.0.jar"
+      ],
+      "fileSize": 5036
+    },
+    {
+      "path": "mods/inventory_sort_neoforge-1.7-fix.jar",
+      "hashes": {
+        "sha1": "6cd49ca87b0a3a41f185216d70441d318bbbb2b4",
+        "sha512": "baa7d6d3874a05d022366ad4985e7417afa0f836db8970e24c98fa92edca8906cfa5444a5051914b4dba8b302d98ef0cb0e11b29233e46543047a5e2cce51647"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/7618/576/inventory_sort_neoforge-1.7-fix.jar"
+      ],
+      "fileSize": 33217
+    },
+    {
+      "path": "mods/resizeablesubtitles-neoforge-1.21.1-1.1.1.jar",
+      "hashes": {
+        "sha1": "f987552d15852a0827eb53c93d229b961ff314ce",
+        "sha512": "bdb48a9750655c007bcd37fc495f97c7715e4b85c234db49555cf93db13784bee271c5b0102cd7199a5d5788efe8456b0611a0e0fc98a70d792fa46dfc79dcd5"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ssABRLvT/versions/YzQkuucp/resizeablesubtitles-neoforge-1.21.1-1.1.1.jar"
+      ],
+      "fileSize": 530853
     }
   ],
   "overrides": "overrides"
