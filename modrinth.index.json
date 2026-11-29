@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.6.6-client",
+  "versionId": "0.6.7-client",
   "name": "整合包1.21.1",
-  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款。",
+  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）。",
   "dependencies": {
     "minecraft": "1.21.1",
     "neoforge": "21.1.265"
@@ -646,6 +646,61 @@
         "https://cdn.modrinth.com/data/SoAnzOY4/versions/2JGn0iYb/ordertocook-1.3.6-neoforge1.21.1.jar"
       ],
       "fileSize": 1300558
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "hashes": {
+        "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+        "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar"
+      ],
+      "fileSize": 1292934
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "hashes": {
+        "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+        "sha512": "33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar"
+      ],
+      "fileSize": 2540723
+    },
+    {
+      "path": "mods/colorwheel-neoforge-1.3.2+mc1.21.1.jar",
+      "hashes": {
+        "sha1": "d4d5681fb5f5b1d95a843b7e752ad746a56c4093",
+        "sha512": "235137566db5f245b27f6db73153d1dac3f40286dc353e2dc7541c5c080ba08e6bb2b94cf0f71248e5b7c182efb84366a23d55e4dc7af90c076473dce60a005f"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/BzHgFoGz/versions/lV874ox8/colorwheel-neoforge-1.3.2%2Bmc1.21.1.jar"
+      ],
+      "fileSize": 515142
+    },
+    {
+      "path": "shaderpacks/MakeUp-UltraFast-9.6a.zip",
+      "hashes": {
+        "sha1": "15a581d5aa92cad742c079dd768aae59e0cd379a",
+        "sha512": "4497cf121736a01c9b4b7c3214d96274edaa44d8bfdd65a26b702ecdf2ae1841db6c1f055b66b3b884c38ea6cea3255dbf006f7e66e2976e1423cf1e0a8e23bb"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/izsIPI7a/versions/vXV151ey/MakeUp-UltraFast-9.6a.zip"
+      ],
+      "fileSize": 406852
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
+      "hashes": {
+        "sha1": "ce5f303920c12f858c6b4c27a521fe7a1ba70aea",
+        "sha512": "edced01fb330af215ac73b8d9d31011565089f971f87145b87f413f40ee2128b48970aed26f8e5e879899647ec847b3eefca64bfc013aabbcf25275a207f663d"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip"
+      ],
+      "fileSize": 567387
     }
   ],
   "overrides": "overrides"
