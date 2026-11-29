@@ -1,0 +1,212 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "02_cook"
+	group: "C6FD3EC1FE1391C7"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "002DC564C02CDCBF"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ ]
+			description: [ "做一块砧板，开始切肉切菜。" ]
+			icon: {
+				id: "farmersdelight:cutting_board"
+			}
+			id: "F37D256208EEF1D2"
+			rewards: [
+				{
+					count: 4
+					id: "37E3CA47F55DC500"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "420A66FDDE902C06"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: [ "农夫乐事基础台" ]
+			tasks: [
+				{
+					id: "31AE8603446CEB32"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+			]
+			title: "砧板开张"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "F37D256208EEF1D2" ]
+			description: [ "造一个灶台，热乎乎的饭从这儿开始。" ]
+			icon: {
+				id: "farm_and_charm:stove"
+			}
+			id: "7E9EF0455B731F28"
+			rewards: [
+				{
+					id: "C5A7AE467C5276C0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "沉浸农艺灶" ]
+			tasks: [
+				{
+					id: "75233CEC901FA1DD"
+					item: {
+						count: 1
+						id: "farm_and_charm:stove"
+					}
+					type: "item"
+				}
+			]
+			title: "架起炉灶"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "F37D256208EEF1D2" ]
+			description: [ "烹饪锅是汤、炖、杂烩的核心。" ]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "A7A5C4319FA32FC0"
+			rewards: [
+				{
+					count: 8
+					id: "C10ACD2FC01F8433"
+					item: {
+						count: 1
+						id: "minecraft:bowl"
+					}
+					type: "item"
+				}
+				{
+					id: "58AA9E8343B5CDE3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "农夫乐事主锅" ]
+			tasks: [
+				{
+					id: "DCCBE4C4BB5000E0"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+			]
+			title: "烹饪锅"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [ "A7A5C4319FA32FC0" ]
+			description: [ "煎锅适合快速出餐。" ]
+			icon: {
+				id: "farmersdelight:skillet"
+			}
+			id: "B923515D04636360"
+			rewards: [
+				{
+					id: "639145FE697AFD50"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "香气四溢" ]
+			tasks: [
+				{
+					id: "D12C310E79DF71C6"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					type: "item"
+				}
+			]
+			title: "煎锅一下"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "B923515D04636360" "7E9EF0455B731F28" ]
+			description: [ "用烹饪锅/灶台做出任意一道 &e农夫乐事或沉浸农艺熟食&r。" "做完勾一下就行（配方自由发挥）。" ]
+			icon: {
+				id: "farmersdelight:vegetable_noodles"
+			}
+			id: "874E196D100EACD0"
+			rewards: [
+				{
+					count: 4
+					id: "BECC8F8A1DC7F629"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "DD915D3A90CE97F1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "随便一道熟食都行" ]
+			tasks: [
+				{
+					id: "8A3B7213C4C7E78B"
+					type: "checkmark"
+				}
+			]
+			title: "端出一顿正经饭"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "874E196D100EACD0" ]
+			description: [ "挑战一道可放置的宴席菜（烤鸡等），证明你厨房毕业了。" ]
+			icon: {
+				id: "farmersdelight:roast_chicken_block"
+			}
+			id: "A694DD60A6A5A2C7"
+			optional: true
+			rewards: [
+				{
+					id: "D898AF4EB17F23C4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: [ "能摆桌上的那种" ]
+			tasks: [
+				{
+					id: "AE1B1E6D5CC050AF"
+					type: "checkmark"
+				}
+			]
+			title: "宴席级大餐"
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [ "锅铲与灶台" ]
+	title: "做饭"
+}

@@ -1,0 +1,302 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "06_aero"
+	group: "53C8BCF14716CE88"
+	icon: {
+		id: "aeronautics:wooden_propeller"
+	}
+	id: "C8337DA9CFD3B15A"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ ]
+			description: [ "&bCreate Aeronautics&r 让装配体真正飞起来。" "先戴上飞行员护目镜，看动能/应力信息。" ]
+			icon: {
+				id: "aeronautics:aviators_goggles"
+			}
+			id: "1D4EB84C277376FC"
+			rewards: [
+				{
+					id: "FA15A5619338FCAC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: [ "先看清应力" ]
+			tasks: [
+				{
+					id: "875354FCDB8B56CC"
+					item: {
+						count: 1
+						id: "aeronautics:aviators_goggles"
+					}
+					type: "item"
+				}
+			]
+			title: "飞行员护目镜"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "1D4EB84C277376FC" ]
+			description: [ "做出木制螺旋桨。" ]
+			icon: {
+				id: "aeronautics:wooden_propeller"
+			}
+			id: "E68CBCE03ED81E7E"
+			rewards: [
+				{
+					id: "BFEA8235C10D59F7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "最朴素的升力" ]
+			tasks: [
+				{
+					id: "4E9F9A25F528FE21"
+					item: {
+						count: 1
+						id: "aeronautics:wooden_propeller"
+					}
+					type: "item"
+				}
+			]
+			title: "木制螺旋桨"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "1D4EB84C277376FC" ]
+			description: [ "螺旋桨轴承：把螺旋桨接到可动结构上。" ]
+			icon: {
+				id: "aeronautics:propeller_bearing"
+			}
+			id: "020B7C278A9BF858"
+			rewards: [
+				{
+					id: "CC2971170C5C8828"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "把桨装上结构" ]
+			tasks: [
+				{
+					id: "639113A0E4F3918F"
+					item: {
+						count: 1
+						id: "aeronautics:propeller_bearing"
+					}
+					type: "item"
+				}
+			]
+			title: "螺旋桨轴承"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [ "E68CBCE03ED81E7E" ]
+			description: [ "做出气球蒙皮（白色或其他颜色都行，本任务认白色）。" ]
+			icon: {
+				id: "aeronautics:white_envelope"
+			}
+			id: "FF5A6A4EB76FF6DE"
+			rewards: [
+				{
+					count: 8
+					id: "5E7F03FE13DBC2EC"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					type: "item"
+				}
+				{
+					id: "124E14D4FA67C632"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "热气球的外衣" ]
+			tasks: [
+				{
+					id: "E0D23559F0A00729"
+					item: {
+						count: 1
+						id: "aeronautics:white_envelope"
+					}
+					type: "item"
+				}
+			]
+			title: "气球蒙皮"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "FF5A6A4EB76FF6DE" ]
+			description: [ "热空气燃烧室提供浮力调节。" ]
+			icon: {
+				id: "aeronautics:adjustable_burner"
+			}
+			id: "049A4F3C97095BC8"
+			rewards: [
+				{
+					id: "A263A0F2D6822653"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "给气囊加热" ]
+			tasks: [
+				{
+					id: "76D3FA9FAE85D3F2"
+					item: {
+						count: 1
+						id: "aeronautics:adjustable_burner"
+					}
+					type: "item"
+				}
+			]
+			title: "热空气燃烧室"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "020B7C278A9BF858" "E68CBCE03ED81E7E" ]
+			description: [ "升级到安山螺旋桨。" ]
+			icon: {
+				id: "aeronautics:andesite_propeller"
+			}
+			id: "9C733CF810D6E8D6"
+			rewards: [
+				{
+					id: "53038CA512E29369"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "更耐造的桨" ]
+			tasks: [
+				{
+					id: "E79EAFB453C0A31D"
+					item: {
+						count: 1
+						id: "aeronautics:andesite_propeller"
+					}
+					type: "item"
+				}
+			]
+			title: "安山螺旋桨"
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [ "049A4F3C97095BC8" "9C733CF810D6E8D6" ]
+			description: [ "拼一架能飞的结构（热气球或螺旋桨机都行）。" "成功离地后勾选。坠机也算交学费。" ]
+			icon: {
+				id: "aeronautics:smart_propeller"
+			}
+			id: "49752155FE4E0E8F"
+			rewards: [
+				{
+					count: 1
+					id: "768B0C596AE65CB7"
+					item: {
+						count: 1
+						id: "aeronautics:smart_propeller"
+					}
+					type: "item"
+				}
+				{
+					id: "8EE55217D5FADD42"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: [ "装配体飞起来就算过" ]
+			tasks: [
+				{
+					id: "2B40224453DACF8A"
+					type: "checkmark"
+				}
+			]
+			title: "第一次离地"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "49752155FE4E0E8F" ]
+			description: [ "装了 &bCreate: Deep Seas&r（潜水艇附属）。" "做出 &a压载水舱 Ballast Tank&r，潜浮靠它灌水/排水。" "注意压力与氧气：潜太深会压扁船体，记得密封与供氧。" ]
+			icon: {
+				id: "create_submarine:ballast_tank"
+			}
+			id: "038D8AEB0FD9DCBA"
+			rewards: [
+				{
+					id: "6727A17D7569EA68"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "Deep Seas 潜水起步" ]
+			tasks: [
+				{
+					id: "50A2F23E2DFAEF28"
+					item: {
+						count: 1
+						id: "create_submarine:ballast_tank"
+					}
+					type: "item"
+				}
+			]
+			title: "压载水舱"
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [ "038D8AEB0FD9DCBA" ]
+			description: [ "用航空学装配体 + Deep Seas 压载/泵/密封壳，造一艘能潜的结构。" "成功下潜再浮出水面后勾选。首潜压力模型选 &eHybrid&r 最省心。" ]
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "291061212EB3A40E"
+			rewards: [
+				{
+					count: 16
+					id: "732468D77F274118"
+					item: {
+						count: 1
+						id: "minecraft:prismarine_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "08C68A3CD8EC6463"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: [ "潜下去再浮上来" ]
+			tasks: [
+				{
+					id: "80825F547DCC59BB"
+					type: "checkmark"
+				}
+			]
+			title: "第一次下潜"
+			x: 10.0d
+			y: 2.5d
+		}
+	]
+	subtitle: [ "螺旋桨、气球与潜水艇" ]
+	title: "航空学"
+}

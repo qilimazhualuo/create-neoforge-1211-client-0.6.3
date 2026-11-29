@@ -1,0 +1,50 @@
+# 本包体温/环境温度调校：
+# - 人体体温变化慢一点，极端伤害慢一点（别动不动秒冻死）
+# - 环境：雪/湿身降温保留，夜里别那么狠
+# - 室内：热源探测范围拉大；加热方块标签扩到炉子/蜡烛/火把等（见数据包）
+
+[general]
+	# 环境温度变化后，人体体温跟上的延迟（tick）。越大越「钝」
+	temperature_change_delay = 700
+	# 护甲相关体温变化延迟
+	armor_temperature_change_delay = 40
+	# 手持物品相关
+	handheld_temperature_change_delay = 300
+	# 玩家自身修正（体温调节）
+	player_temperature_change_delay = 100
+	# 吃喝加热/降温生效延迟
+	internal_temperature_change_delay = 15
+	# 从极端温度回弹
+	extremity_rebound_temperature_change_delay = 200
+	# 冰/热状态多久才开始掉血
+	extremity_damage_delay = 800
+	# 气候豁免时长（重生保护）
+	climate_clemency_duration = 8000
+	climate_clemency_respawning = true
+	consumable_effect_duration = 1600
+	temperature_modifier_order = ["player_modifiers", "item_modifier", "armor_modifier", "internal_modifier"]
+
+[altitude]
+	temperature_drop_altitude = 180
+	temperature_rise_altitude = -48
+	# 表面以上才吃环境修正；屋子/洞穴略友好
+	environmental_modifier_altitude = 55
+
+[immersion]
+	wet_ticks = 30
+	powdered_snow_temperature_change = -2
+	snow_temperature_change = -1
+	wet_temperature_change = -1
+	on_fire_temperature_change = 2
+
+[blocks]
+	# 热源/冷源探测距离（原版 8，拉到 12：屋里炉子/灯笼更好罩住人）
+	near_heat_cool_proximity = 12
+
+[toggles]
+	enable_temperature = true
+
+[time]
+	# 夜里别那么狠：热群系 -1，普通夜晚 0（屋子+热源更容易暖回来）
+	night_hot_temperature_change = -1
+	night_temperature_change = 0

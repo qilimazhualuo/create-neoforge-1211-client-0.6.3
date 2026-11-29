@@ -1,0 +1,408 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "01_farm"
+	group: "C6FD3EC1FE1391C7"
+	icon: {
+		id: "farm_and_charm:barley_seeds"
+	}
+	id: "E9EB1B0123DFA2A2"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ ]
+			description: [ "&6田野·厨房·齿轮·蓝天&r" "" "这条线带你：&a种地（看季节）→ 做饭 → 酿酒 → 开餐厅卖饭赚钱 → Create → 航空学/潜水艇&r。" "沉浸农艺 + 农夫乐事靠 &e兼容桥&r 同装；灶台可能各用各的，两套都留着就行。" "&b静谧四季&r + &6意志坚定&r：太热太冷会掉血；作物看季节，温室用玻璃顶。" "任务&c不会没收&r你的物品，奖励自己点领取。" ]
+			icon: {
+				id: "minecraft:bread"
+			}
+			id: "6B8D240B7C1551B6"
+			rewards: [
+				{
+					count: 8
+					id: "4E7F2607DAEFDEF4"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					count: 8
+					id: "AE3C5F87A8743668"
+					item: {
+						count: 1
+						id: "farm_and_charm:barley_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "7705B895D52E5145"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: [ "机械动力也要吃饭" ]
+			tasks: [
+				{
+					id: "7A62E85F11B03D53"
+					type: "checkmark"
+				}
+			]
+			title: "开书：先填饱肚子"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "6B8D240B7C1551B6" ]
+			description: [ "本包装了 &a倒下的树 FallingTree&r：斧头砍树干，整棵会&e动画倒下再掉落&r。" "去砍倒任意一棵树，感受一下就勾选。" ]
+			icon: {
+				id: "minecraft:iron_axe"
+			}
+			id: "A05DF4019073C0D0"
+			rewards: [
+				{
+					count: 1
+					id: "984B826CB51343DC"
+					item: {
+						count: 1
+						id: "minecraft:iron_axe"
+					}
+					type: "item"
+				}
+				{
+					id: "1A6BA5EB2E89BACE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "FallingTree 倒下动画" ]
+			tasks: [
+				{
+					id: "09890E1A02ECB7B5"
+					type: "checkmark"
+				}
+			]
+			title: "一斧倒一棵"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [ "6B8D240B7C1551B6" ]
+			description: [ "沉浸农艺的种子主要来自 &a野生作物&r。" "出门转转，把野大麦/野番茄等捡回家。" ]
+			icon: {
+				id: "farm_and_charm:wild_barley"
+			}
+			id: "035C38DF56810FBA"
+			rewards: [
+				{
+					id: "944653CC518104EF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "别只会砍树" ]
+			tasks: [
+				{
+					advancement: "farm_and_charm:main/find_wild_crops"
+					criterion: ""
+					id: "2E8BE773DF5B07BE"
+					type: "advancement"
+				}
+			]
+			title: "荒野里捡种子"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "6B8D240B7C1551B6" ]
+			description: [ "合成 &b节气日历&r，看二十四节气和季节。" "作物看湿度/节气；&c冬天外面难种&r，温室（玻璃棚）救急。" "冬天全图统一下雪，积雪不会只跟在你屁股后面那一小圈。" ]
+			icon: {
+				id: "eclipticseasons:calendar"
+			}
+			id: "33C6B505A7F1B82C"
+			rewards: [
+				{
+					count: 32
+					id: "69060B51776B6CF6"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+				{
+					id: "39B933E02AE0650E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "节气日历" ]
+			tasks: [
+				{
+					id: "30103B7972827182"
+					item: {
+						count: 1
+						id: "eclipticseasons:calendar"
+					}
+					type: "item"
+				}
+			]
+			title: "看看现在是哪季"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [ "33C6B505A7F1B82C" ]
+			description: [ "&6意志坚定&r：过热 / 过冷会掉血。" "做个温度计看环境温度；夏天沙漠、冬天雪地尤其要命。" "皮革/树叶装备、营火、调温块能救命；口渴也一并管着，记得喝干净水。" ]
+			icon: {
+				id: "toughasnails:thermometer"
+			}
+			id: "19BC4C2EADD7244C"
+			rewards: [
+				{
+					count: 8
+					id: "DFDB00D09A3E8E38"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "2AF6D90EF463C81B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "别热死别冻死" ]
+			tasks: [
+				{
+					id: "5128AD1A1977E0F9"
+					item: {
+						count: 1
+						id: "toughasnails:thermometer"
+					}
+					type: "item"
+				}
+			]
+			title: "体温计到手"
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [ "035C38DF56810FBA" ]
+			description: [ "做一把锄头，把土翻成耕地。" ]
+			icon: {
+				id: "minecraft:stone_hoe"
+			}
+			id: "C7A75ADBC6D20836"
+			rewards: [
+				{
+					count: 16
+					id: "7A5D00CD2C3DC6A7"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+				{
+					id: "0D1B7EE3B2D09D26"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "石锄起步" ]
+			tasks: [
+				{
+					id: "D61F2BD09F3EE59B"
+					item: {
+						count: 1
+						id: "minecraft:stone_hoe"
+					}
+					type: "item"
+				}
+			]
+			title: "翻一方土"
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [ "C7A75ADBC6D20836" ]
+			description: [ "种大麦并收获。大麦后面做饭、酿酒都用得上。" "留意当前季节是否适合这茬作物；不对季就盖温室。" ]
+			icon: {
+				id: "farm_and_charm:barley"
+			}
+			id: "6C53D606FD0A3689"
+			rewards: [
+				{
+					count: 8
+					id: "184CA77454EBB05A"
+					item: {
+						count: 1
+						id: "farm_and_charm:barley_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "F121F831D46298D5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "农艺主粮之一" ]
+			tasks: [
+				{
+					id: "B49FF665E05B5D65"
+					item: {
+						count: 1
+						id: "farm_and_charm:barley"
+					}
+					type: "item"
+				}
+			]
+			title: "种下大麦"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [ "33C6B505A7F1B82C" "C7A75ADBC6D20836" ]
+			description: [ "静谧四季温室规则：作物&e正上方 16 格内&r有 &a完整玻璃方块&r（染色玻璃也行，玻璃板不行）。" "盖好后错季也能正常生长。先弄齐至少 16 块玻璃，再去田上盖顶。" ]
+			icon: {
+				id: "minecraft:glass"
+			}
+			id: "88AC12D006352E1C"
+			rewards: [
+				{
+					count: 32
+					id: "DD5165FB2485E372"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+				{
+					id: "41C2540D4E687D6A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "玻璃顶 = 四季能种" ]
+			tasks: [
+				{
+					id: "B8417680B674247B"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+			]
+			title: "搭个温室"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [ "6C53D606FD0A3689" ]
+			description: [ "用沉浸农艺的路线做出 &a肥料&r。" ]
+			icon: {
+				id: "farm_and_charm:fertilizer"
+			}
+			id: "C27858DEA9EEA751"
+			rewards: [
+				{
+					id: "83F4328BA49683DB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "别浪费厨余" ]
+			tasks: [
+				{
+					id: "82F41F01F73A4774"
+					item: {
+						count: 1
+						id: "farm_and_charm:fertilizer"
+					}
+					type: "item"
+				}
+			]
+			title: "堆出肥料"
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [ "C27858DEA9EEA751" ]
+			description: [ "合成肥沃泥土，再锄成不会踩坏的田。" ]
+			icon: {
+				id: "farm_and_charm:fertilized_soil"
+			}
+			id: "44C7A7146BFF7BB3"
+			rewards: [
+				{
+					count: 9
+					id: "611D156DD682FC85"
+					item: {
+						count: 1
+						id: "farm_and_charm:fertilizer"
+					}
+					type: "item"
+				}
+				{
+					id: "4B6935BAD9D5760E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "九肥换一土" ]
+			tasks: [
+				{
+					id: "B4EDCD26AB132FB6"
+					item: {
+						count: 1
+						id: "farm_and_charm:fertilized_soil"
+					}
+					type: "item"
+				}
+			]
+			title: "肥沃泥土"
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [ "44C7A7146BFF7BB3" ]
+			description: [ "沉浸农艺自带 &b洒水器&r：接水、保湿、下雨能歇着。" "后面机械线还有齿轮与麦穗的灌溉塔，先把这套跑通。" "记得：洒水器&c不管季节&r，错季还是要温室。" ]
+			icon: {
+				id: "farm_and_charm:water_sprinkler"
+			}
+			id: "9B2BCEB0B5917CF9"
+			rewards: [
+				{
+					id: "D2DEFE989DA879C4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "农艺自带" ]
+			tasks: [
+				{
+					id: "2AF3BD748EA65BA8"
+					item: {
+						count: 1
+						id: "farm_and_charm:water_sprinkler"
+					}
+					type: "item"
+				}
+			]
+			title: "洒水器上线"
+			x: 10.0d
+			y: 0.5d
+		}
+	]
+	subtitle: [ "从野生作物到肥沃农田" ]
+	title: "种地"
+}

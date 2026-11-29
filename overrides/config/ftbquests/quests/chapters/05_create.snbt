@@ -1,0 +1,332 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "05_create"
+	group: "53C8BCF14716CE88"
+	icon: {
+		id: "create:wrench"
+	}
+	id: "A2342087C3E31DF2"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ ]
+			description: [ "铁+安山岩（或锌路线）做出 &b安山合金&r。" "后面几乎所有动能机器都绕不开它。" ]
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			id: "B12549E37E66FDF5"
+			rewards: [
+				{
+					count: 8
+					id: "7C1624FCA6EABE2E"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					id: "1D7B8041A96C55FE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: [ "Create 的血液" ]
+			tasks: [
+				{
+					id: "6ACC5C53C6C6F513"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			title: "安山合金"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "B12549E37E66FDF5" ]
+			description: [ "合成扳手，旋转、连接、拆装全靠它。" ]
+			icon: {
+				id: "create:wrench"
+			}
+			id: "35318D85DBDBF88B"
+			rewards: [
+				{
+					id: "EBDE5D9A67639DB6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "装配体的遥控器" ]
+			tasks: [
+				{
+					id: "30BA5E631367D13A"
+					item: {
+						count: 1
+						id: "create:wrench"
+					}
+					type: "item"
+				}
+			]
+			title: "扳手在手"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "B12549E37E66FDF5" ]
+			description: [ "做一批传动轴。" ]
+			icon: {
+				id: "create:shaft"
+			}
+			id: "BA0F97042370EA0C"
+			rewards: [
+				{
+					count: 8
+					id: "0AD85722BCA21FAF"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+				{
+					id: "C267318810D5CA20"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "动能血管" ]
+			tasks: [
+				{
+					id: "3C556C6C8F84493C"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+			]
+			title: "传动轴"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [ "BA0F97042370EA0C" ]
+			description: [ "做出小齿轮。大齿轮自己看着做。" ]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "9B8829B075662F57"
+			rewards: [
+				{
+					count: 4
+					id: "2D9F24E1F36C90DB"
+					item: {
+						count: 1
+						id: "create:large_cogwheel"
+					}
+					type: "item"
+				}
+				{
+					id: "CD8C8E6B6222D119"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "小齿轮 + 大齿轮" ]
+			tasks: [
+				{
+					id: "17FBCE7717F7D2E1"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+			]
+			title: "齿轮咬合"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "9B8829B075662F57" ]
+			description: [ "做出 &e手摇曲柄&r 或 &b水车&r，让轴转起来。" "本任务认水车；手摇玩家可自己做。" ]
+			icon: {
+				id: "create:water_wheel"
+			}
+			id: "9A20846C4EFE653B"
+			rewards: [
+				{
+					id: "A3D465D17365141D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "手摇或水车" ]
+			tasks: [
+				{
+					id: "361ECCA79D72FB2D"
+					item: {
+						count: 1
+						id: "create:water_wheel"
+					}
+					type: "item"
+				}
+			]
+			title: "第一股动力"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "9B8829B075662F57" ]
+			description: [ "机械冲压机：压板、压合物品。" ]
+			icon: {
+				id: "create:mechanical_press"
+			}
+			id: "C1B89DC3CE373DEA"
+			rewards: [
+				{
+					id: "B92A2CEAE2A3B86E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "板材与压缩" ]
+			tasks: [
+				{
+					id: "30ED9FD468C49DEF"
+					item: {
+						count: 1
+						id: "create:mechanical_press"
+					}
+					type: "item"
+				}
+			]
+			title: "冲压机"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [ "C1B89DC3CE373DEA" ]
+			description: [ "搅拌机配合盆，很多合金和食物自动化都靠这对。" ]
+			icon: {
+				id: "create:mechanical_mixer"
+			}
+			id: "35E7FB9BFAB4A8C0"
+			rewards: [
+				{
+					count: 8
+					id: "A0B3EA686B4D456B"
+					item: {
+						count: 1
+						id: "create:andesite_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "4E52025222B41667"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "自动化合成心脏" ]
+			tasks: [
+				{
+					id: "AB535147071A4F6C"
+					item: {
+						count: 1
+						id: "create:mechanical_mixer"
+					}
+					type: "item"
+				}
+				{
+					id: "DD4933ED39B1B012"
+					item: {
+						count: 1
+						id: "create:basin"
+					}
+					type: "item"
+				}
+			]
+			title: "搅拌机 + 盆"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "35E7FB9BFAB4A8C0" ]
+			description: [ "合成皮带连接器，把物品送上产线。" ]
+			icon: {
+				id: "create:belt_connector"
+			}
+			id: "89FC33824A470023"
+			rewards: [
+				{
+					id: "819FDDA000B53EF2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "物流开张" ]
+			tasks: [
+				{
+					id: "090DF4A42F3A7F55"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+					type: "item"
+				}
+			]
+			title: "传送带"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "89FC33824A470023" ]
+			description: [ "用搅拌机等路线做出黄铜锭，解锁更高级机器。" ]
+			icon: {
+				id: "create:brass_ingot"
+			}
+			id: "532780D9DB293403"
+			rewards: [
+				{
+					count: 2
+					id: "15CC7A3E7DF0B59B"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+				{
+					id: "94AA88897CA749D1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: [ "精密构件前夜" ]
+			tasks: [
+				{
+					id: "D000485110DD6245"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			title: "黄铜时代"
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [ "从合金到产线" ]
+	title: "机械动力"
+}

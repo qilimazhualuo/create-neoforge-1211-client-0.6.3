@@ -1,0 +1,63 @@
+# 本包冬雪配置：全图统一下雪节奏 + 视觉积雪 + 原版积雪层，冬天几乎不停雪。
+# 生成后游戏读这个；别和 Serene Seasons 同装。
+
+[Weather]
+	# 用节气驱动天气，而不是原版随机
+	useSolarWeather = true
+	# 沙漠也允许降水（冬天能下雪）
+	notRainInDesert = false
+	# 拉高降雨/降雪触发倍率；冬天基本挂着雪
+	rainChanceMultiplier = 280
+	thunderChanceMultiplier = 40
+	# 积雪盖得快、化得慢
+	snowAccumulationSpeedMultiplier = 2.5
+	snowMeltSpeedMultiplier = 0.15
+	# 极端寒冷群系开档就有雪
+	shouldInitSnowForExtremeColdBiomes = true
+
+[Snow]
+	# 冬天暖群系也出视觉积雪覆盖（解决「只在玩家周围一点」的观感）
+	snowyWinter = true
+	# 世界内同步积雪状态
+	SnowInWorld = true
+	# 区块加载立刻同步积雪覆盖
+	ForceSnowyChunkUpdate = true
+	forceChunkUpdateOnlyWhenMelt = false
+	snowyUnderSnowLike = true
+	stepMelt = false
+
+[Temperature]
+	# 夏天正午中暑与 TAN 叠太狠，关掉；体温交给意志坚定
+	heatStroke = false
+	# 允许结冰积雪 + 温度够才化
+	vanillaSnowAndIce = true
+	iceMelt = true
+	snowKeepInSnowyBiomes = true
+
+[Resource]
+	# 全主世界统一下雪节奏，别按群系各下各的
+	SnowfallTiming = "UNIFIED"
+
+[Crop]
+	# 保留季节作物限制，但温室按经典「头顶有遮挡」就算，别搞复杂核心
+	enableCrop = true
+	# 湿度别卡太死，过渡平滑一点
+	enableCropHumidityControl = true
+	cropHumidityTransition = true
+	# 错季骨粉别浪费
+	boneMealConsumeOnFailure = false
+	boneMealFailureMessage = true
+	# 简化温室：头顶覆盖即可（接近静谧四季玻璃棚体验）
+	simpleGreenHouse = true
+	GreenHouseMaxRadius = 12
+	GreenHouseMaxHeight = 8
+	# 弱光温室失败率压低
+	darkGreenhouseFailChance = 0.02
+	# 未登记作物也按默认季节/湿度规则走，避免「怪模组作物完全不管」
+	forceCompatMode = true
+	ForceCompatCropLeafWithering = false
+	noCostHumidifier = true
+	useSquareGreenHouseRange = true
+	GreenHouseCheckMode = "CHECK_DIRECTIONS_TOP_ONLY"
+	HumidityTankRange = 8
+

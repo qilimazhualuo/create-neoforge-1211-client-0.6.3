@@ -1,0 +1,164 @@
+{
+	chapter.002DC564C02CDCBF.quest_subtitle: "锅铲与灶台"
+	chapter.002DC564C02CDCBF.title: "做饭"
+	chapter.3F21A44514AB4577.quest_subtitle: "葡园酒香 + 酿酒坊"
+	chapter.3F21A44514AB4577.title: "酿酒"
+	chapter.A2342087C3E31DF2.quest_subtitle: "从合金到产线"
+	chapter.A2342087C3E31DF2.title: "机械动力"
+	chapter.A38BDA48071C5458.quest_subtitle: "种地做饭 → 卖给客人 → 赚钱购物"
+	chapter.A38BDA48071C5458.title: "开餐厅"
+	chapter.C8337DA9CFD3B15A.quest_subtitle: "螺旋桨、气球与潜水艇"
+	chapter.C8337DA9CFD3B15A.title: "航空学"
+	chapter.E9EB1B0123DFA2A2.quest_subtitle: "从野生作物到肥沃农田"
+	chapter.E9EB1B0123DFA2A2.title: "种地"
+	chapter_group.53C8BCF14716CE88.title: "机械与天空"
+	chapter_group.C6FD3EC1FE1391C7.title: "生存与田园"
+	quest.020B7C278A9BF858.quest_desc: [ "螺旋桨轴承：把螺旋桨接到可动结构上。" ]
+	quest.020B7C278A9BF858.quest_subtitle: "把桨装上结构"
+	quest.020B7C278A9BF858.title: "螺旋桨轴承"
+	quest.035C38DF56810FBA.quest_desc: [ "沉浸农艺的种子主要来自 &a野生作物&r。" "出门转转，把野大麦/野番茄等捡回家。" ]
+	quest.035C38DF56810FBA.quest_subtitle: "别只会砍树"
+	quest.035C38DF56810FBA.title: "荒野里捡种子"
+	quest.038D8AEB0FD9DCBA.quest_desc: [ "装了 &bCreate: Deep Seas&r（潜水艇附属）。" "做出 &a压载水舱 Ballast Tank&r，潜浮靠它灌水/排水。" "注意压力与氧气：潜太深会压扁船体，记得密封与供氧。" ]
+	quest.038D8AEB0FD9DCBA.quest_subtitle: "Deep Seas 潜水起步"
+	quest.038D8AEB0FD9DCBA.title: "压载水舱"
+	quest.049A4F3C97095BC8.quest_desc: [ "热空气燃烧室提供浮力调节。" ]
+	quest.049A4F3C97095BC8.quest_subtitle: "给气囊加热"
+	quest.049A4F3C97095BC8.title: "热空气燃烧室"
+	quest.19BC4C2EADD7244C.quest_desc: [ "&6意志坚定&r：过热 / 过冷会掉血。" "做个温度计看环境温度；夏天沙漠、冬天雪地尤其要命。" "皮革/树叶装备、营火、调温块能救命；口渴也一并管着，记得喝干净水。" ]
+	quest.19BC4C2EADD7244C.quest_subtitle: "别热死别冻死"
+	quest.19BC4C2EADD7244C.title: "体温计到手"
+	quest.1D4EB84C277376FC.quest_desc: [ "&bCreate Aeronautics&r 让装配体真正飞起来。" "先戴上飞行员护目镜，看动能/应力信息。" ]
+	quest.1D4EB84C277376FC.quest_subtitle: "先看清应力"
+	quest.1D4EB84C277376FC.title: "飞行员护目镜"
+	quest.1FB11F927A21C519.quest_desc: [ "合成并准备葡萄藤杆，搭种植架。" ]
+	quest.1FB11F927A21C519.quest_subtitle: "给葡萄爬的架子"
+	quest.1FB11F927A21C519.title: "立起葡萄藤杆"
+	quest.291061212EB3A40E.quest_desc: [ "用航空学装配体 + Deep Seas 压载/泵/密封壳，造一艘能潜的结构。" "成功下潜再浮出水面后勾选。首潜压力模型选 &eHybrid&r 最省心。" ]
+	quest.291061212EB3A40E.quest_subtitle: "潜下去再浮上来"
+	quest.291061212EB3A40E.title: "第一次下潜"
+	quest.33C6B505A7F1B82C.quest_desc: [ "合成 &b节气日历&r，看二十四节气和季节。" "作物看湿度/节气；&c冬天外面难种&r，温室（玻璃棚）救急。" "冬天全图统一下雪，积雪不会只跟在你屁股后面那一小圈。" ]
+	quest.33C6B505A7F1B82C.quest_subtitle: "节气日历"
+	quest.33C6B505A7F1B82C.title: "看看现在是哪季"
+	quest.35318D85DBDBF88B.quest_desc: [ "合成扳手，旋转、连接、拆装全靠它。" ]
+	quest.35318D85DBDBF88B.quest_subtitle: "装配体的遥控器"
+	quest.35318D85DBDBF88B.title: "扳手在手"
+	quest.35E7FB9BFAB4A8C0.quest_desc: [ "搅拌机配合盆，很多合金和食物自动化都靠这对。" ]
+	quest.35E7FB9BFAB4A8C0.quest_subtitle: "自动化合成心脏"
+	quest.35E7FB9BFAB4A8C0.title: "搅拌机 + 盆"
+	quest.44C7A7146BFF7BB3.quest_desc: [ "合成肥沃泥土，再锄成不会踩坏的田。" ]
+	quest.44C7A7146BFF7BB3.quest_subtitle: "九肥换一土"
+	quest.44C7A7146BFF7BB3.title: "肥沃泥土"
+	quest.49752155FE4E0E8F.quest_desc: [ "拼一架能飞的结构（热气球或螺旋桨机都行）。" "成功离地后勾选。坠机也算交学费。" ]
+	quest.49752155FE4E0E8F.quest_subtitle: "装配体飞起来就算过"
+	quest.49752155FE4E0E8F.title: "第一次离地"
+	quest.532780D9DB293403.quest_desc: [ "用搅拌机等路线做出黄铜锭，解锁更高级机器。" ]
+	quest.532780D9DB293403.quest_subtitle: "精密构件前夜"
+	quest.532780D9DB293403.title: "黄铜时代"
+	quest.5A1F620BD577F23D.quest_desc: [ "种出并收获葡萄。" ]
+	quest.5A1F620BD577F23D.quest_subtitle: "红的白的都行"
+	quest.5A1F620BD577F23D.title: "摘一串葡萄"
+	quest.6B8D240B7C1551B6.quest_desc: [ "&6田野·厨房·齿轮·蓝天&r" "" "这条线带你：&a种地（看季节）→ 做饭 → 酿酒 → 开餐厅卖饭赚钱 → Create → 航空学/潜水艇&r。" "沉浸农艺 + 农夫乐事靠 &e兼容桥&r 同装；灶台可能各用各的，两套都留着就行。" "&b静谧四季&r + &6意志坚定&r：太热太冷会掉血；作物看季节，温室用玻璃顶。" "任务&c不会没收&r你的物品，奖励自己点领取。" ]
+	quest.6B8D240B7C1551B6.quest_subtitle: "机械动力也要吃饭"
+	quest.6B8D240B7C1551B6.title: "开书：先填饱肚子"
+	quest.6C53D606FD0A3689.quest_desc: [ "种大麦并收获。大麦后面做饭、酿酒都用得上。" "留意当前季节是否适合这茬作物；不对季就盖温室。" ]
+	quest.6C53D606FD0A3689.quest_subtitle: "农艺主粮之一"
+	quest.6C53D606FD0A3689.title: "种下大麦"
+	quest.6DD8D953227AD577.quest_desc: [ "用餐厅系统连续完成至少 3 单（堂食或外卖都行）。" ]
+	quest.6DD8D953227AD577.quest_subtitle: "连做三单"
+	quest.6DD8D953227AD577.title: "忙碌的一晚"
+	quest.72DEDA0DA8E933A8.quest_desc: [ "放置接单机（Order Machine）。" "可接堂食、外卖、加急、上门客人等订单——挑着接就行。" ]
+	quest.72DEDA0DA8E933A8.quest_subtitle: "餐厅心脏"
+	quest.72DEDA0DA8E933A8.title: "接单机就位"
+	quest.74A62D1A692166C5.quest_desc: [ "酿出任意一瓶葡萄酒（红葡萄酒等）。" ]
+	quest.74A62D1A692166C5.quest_subtitle: "干杯"
+	quest.74A62D1A692166C5.title: "第一瓶葡萄酒"
+	quest.7E9EF0455B731F28.quest_desc: [ "造一个灶台，热乎乎的饭从这儿开始。" ]
+	quest.7E9EF0455B731F28.quest_subtitle: "沉浸农艺灶"
+	quest.7E9EF0455B731F28.title: "架起炉灶"
+	quest.823E27EF33029C8E.quest_desc: [ "做出陈酿桶，开始把汁变成酒。" ]
+	quest.823E27EF33029C8E.quest_subtitle: "时间是酿酒师的朋友"
+	quest.823E27EF33029C8E.title: "陈酿桶就位"
+	quest.874E196D100EACD0.quest_desc: [ "用烹饪锅/灶台做出任意一道 &e农夫乐事或沉浸农艺熟食&r。" "做完勾一下就行（配方自由发挥）。" ]
+	quest.874E196D100EACD0.quest_subtitle: "随便一道熟食都行"
+	quest.874E196D100EACD0.title: "端出一顿正经饭"
+	quest.88AC12D006352E1C.quest_desc: [ "静谧四季温室规则：作物&e正上方 16 格内&r有 &a完整玻璃方块&r（染色玻璃也行，玻璃板不行）。" "盖好后错季也能正常生长。先弄齐至少 16 块玻璃，再去田上盖顶。" ]
+	quest.88AC12D006352E1C.quest_subtitle: "玻璃顶 = 四季能种"
+	quest.88AC12D006352E1C.title: "搭个温室"
+	quest.89FC33824A470023.quest_desc: [ "合成皮带连接器，把物品送上产线。" ]
+	quest.89FC33824A470023.quest_subtitle: "物流开张"
+	quest.89FC33824A470023.title: "传送带"
+	quest.97A620670B5B2302.quest_desc: [ "把葡萄加工成葡萄汁。" ]
+	quest.97A620670B5B2302.quest_subtitle: "酒的前奏"
+	quest.97A620670B5B2302.title: "榨出葡萄汁"
+	quest.9A20846C4EFE653B.quest_desc: [ "做出 &e手摇曲柄&r 或 &b水车&r，让轴转起来。" "本任务认水车；手摇玩家可自己做。" ]
+	quest.9A20846C4EFE653B.quest_subtitle: "手摇或水车"
+	quest.9A20846C4EFE653B.title: "第一股动力"
+	quest.9B2BCEB0B5917CF9.quest_desc: [ "沉浸农艺自带 &b洒水器&r：接水、保湿、下雨能歇着。" "后面机械线还有齿轮与麦穗的灌溉塔，先把这套跑通。" "记得：洒水器&c不管季节&r，错季还是要温室。" ]
+	quest.9B2BCEB0B5917CF9.quest_subtitle: "农艺自带"
+	quest.9B2BCEB0B5917CF9.title: "洒水器上线"
+	quest.9B8829B075662F57.quest_desc: [ "做出小齿轮。大齿轮自己看着做。" ]
+	quest.9B8829B075662F57.quest_subtitle: "小齿轮 + 大齿轮"
+	quest.9B8829B075662F57.title: "齿轮咬合"
+	quest.9C733CF810D6E8D6.quest_desc: [ "升级到安山螺旋桨。" ]
+	quest.9C733CF810D6E8D6.quest_subtitle: "更耐造的桨"
+	quest.9C733CF810D6E8D6.title: "安山螺旋桨"
+	quest.A05DF4019073C0D0.quest_desc: [ "本包装了 &a倒下的树 FallingTree&r：斧头砍树干，整棵会&e动画倒下再掉落&r。" "去砍倒任意一棵树，感受一下就勾选。" ]
+	quest.A05DF4019073C0D0.quest_subtitle: "FallingTree 倒下动画"
+	quest.A05DF4019073C0D0.title: "一斧倒一棵"
+	quest.A694DD60A6A5A2C7.quest_desc: [ "挑战一道可放置的宴席菜（烤鸡等），证明你厨房毕业了。" ]
+	quest.A694DD60A6A5A2C7.quest_subtitle: "能摆桌上的那种"
+	quest.A694DD60A6A5A2C7.title: "宴席级大餐"
+	quest.A7A5C4319FA32FC0.quest_desc: [ "烹饪锅是汤、炖、杂烩的核心。" ]
+	quest.A7A5C4319FA32FC0.quest_subtitle: "农夫乐事主锅"
+	quest.A7A5C4319FA32FC0.title: "烹饪锅"
+	quest.A8F0B006E648459B.quest_desc: [ "&6Let's Do Brewery&r 负责啤酒/节庆酒线。" "做出酿造台或酿出第一杯啤酒后勾选。" "酒花、麦芽、铜壶按 JEI 配方走。" ]
+	quest.A8F0B006E648459B.quest_subtitle: "铜壶与酒花"
+	quest.A8F0B006E648459B.title: "啤酒线：酿酒坊"
+	quest.AE471341BAC92B01.quest_desc: [ "&6赚钱玩法有两条（可以一起玩）：&r" "" "&e1. 下单了！Order To Cook&r" "菜单牌挂菜 → 接单机收单 → 堂食/外卖客人 → 餐厅货币升级。" "" "&a2. 契约与盛宴 Contracts & Feasts&r" "契约板接村民订单，做完交单换 &2绿宝石&r，再去村民那买东西。" "" "厨房还是农夫乐事 / 沉浸农艺那套锅灶。" ]
+	quest.AE471341BAC92B01.quest_subtitle: "两条赚钱线"
+	quest.AE471341BAC92B01.title: "开业构想"
+	quest.B12549E37E66FDF5.quest_desc: [ "铁+安山岩（或锌路线）做出 &b安山合金&r。" "后面几乎所有动能机器都绕不开它。" ]
+	quest.B12549E37E66FDF5.quest_subtitle: "Create 的血液"
+	quest.B12549E37E66FDF5.title: "安山合金"
+	quest.B86D4C741CE21016.quest_desc: [ "合成并放置 &a契约板&r（Contracts & Feasts）。" "村庄里也可能自然生成。接订单、做菜、交单换绿宝石。" ]
+	quest.B86D4C741CE21016.quest_subtitle: "村民也要吃饭"
+	quest.B86D4C741CE21016.title: "契约板"
+	quest.B923515D04636360.quest_desc: [ "煎锅适合快速出餐。" ]
+	quest.B923515D04636360.quest_subtitle: "香气四溢"
+	quest.B923515D04636360.title: "煎锅一下"
+	quest.BA0F97042370EA0C.quest_desc: [ "做一批传动轴。" ]
+	quest.BA0F97042370EA0C.quest_subtitle: "动能血管"
+	quest.BA0F97042370EA0C.title: "传动轴"
+	quest.BA58840B918947B9.quest_desc: [ "在 &eOrder To Cook&r 里做出菜单牌（Sign Board），" "把你想卖的食物放上去，接单机才会按菜单出单。" ]
+	quest.BA58840B918947B9.quest_subtitle: "Sign Board / 菜单牌"
+	quest.BA58840B918947B9.title: "挂出菜单"
+	quest.C1B89DC3CE373DEA.quest_desc: [ "机械冲压机：压板、压合物品。" ]
+	quest.C1B89DC3CE373DEA.quest_subtitle: "板材与压缩"
+	quest.C1B89DC3CE373DEA.title: "冲压机"
+	quest.C27858DEA9EEA751.quest_desc: [ "用沉浸农艺的路线做出 &a肥料&r。" ]
+	quest.C27858DEA9EEA751.quest_subtitle: "别浪费厨余"
+	quest.C27858DEA9EEA751.title: "堆出肥料"
+	quest.C7A75ADBC6D20836.quest_desc: [ "做一把锄头，把土翻成耕地。" ]
+	quest.C7A75ADBC6D20836.quest_subtitle: "石锄起步"
+	quest.C7A75ADBC6D20836.title: "翻一方土"
+	quest.C7F87035712C91C8.quest_desc: [ "本包酿酒两条线：" "&a葡园酒香 Vinery&r（葡萄酒）" "&6酿酒坊 Brewery&r（啤酒/威士忌那套）" "" "先搞到红葡萄种子。" ]
+	quest.C7F87035712C91C8.quest_subtitle: "葡园起步"
+	quest.C7F87035712C91C8.title: "葡萄种子到手"
+	quest.D26EAA33D8EB808D.quest_desc: [ "接一单 → 按要求做好菜 → 操作台装盘或打包 → 交给客人。" "完成第一单后勾选。赚到的货币用来升级餐厅。" ]
+	quest.D26EAA33D8EB808D.quest_subtitle: "装盘/打包交给客人"
+	quest.D26EAA33D8EB808D.title: "完成第一单"
+	quest.E68CBCE03ED81E7E.quest_desc: [ "做出木制螺旋桨。" ]
+	quest.E68CBCE03ED81E7E.quest_subtitle: "最朴素的升力"
+	quest.E68CBCE03ED81E7E.title: "木制螺旋桨"
+	quest.EEEADBB72230FBF6.quest_desc: [ "用契约板赚到的绿宝石，去找农民/屠夫/工具匠买种子、肉、工具。" "买到任意东西后勾选。" ]
+	quest.EEEADBB72230FBF6.quest_subtitle: "拿钱去村民那买"
+	quest.EEEADBB72230FBF6.title: "绿宝石购物"
+	quest.F37D256208EEF1D2.quest_desc: [ "做一块砧板，开始切肉切菜。" ]
+	quest.F37D256208EEF1D2.quest_subtitle: "农夫乐事基础台"
+	quest.F37D256208EEF1D2.title: "砧板开张"
+	quest.FF5A6A4EB76FF6DE.quest_desc: [ "做出气球蒙皮（白色或其他颜色都行，本任务认白色）。" ]
+	quest.FF5A6A4EB76FF6DE.quest_subtitle: "热气球的外衣"
+	quest.FF5A6A4EB76FF6DE.title: "气球蒙皮"
+	title: "田野·厨房·齿轮·蓝天"
+}

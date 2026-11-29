@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.6.17-client",
+  "versionId": "0.6.19-client",
   "name": "整合包1.21.1",
   "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）；含 Coastal Waves、Create Structures Arise/Rustic、Mobs TACZ；补 NeuroLib（Mobs TACZ 前置）；含 Create Tracks+ 履带（车轮用航空学）；含文礼 Civillis；含 Mouse Tweaks（拖拽转移）；含 Open Together 连开门；补回 Jade 准星信息；含 Create Connected 创意传动；含 Copycats+；含 Ultramarine 中式建筑；含 Aero-Schematic Fix（打字机蓝图按键）。",
   "dependencies": {
@@ -571,17 +571,6 @@
       "fileSize": 90717
     },
     {
-      "path": "mods/SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
-      "hashes": {
-        "sha1": "6b98eb4e64344bb8aba424187ed08bf04e59dccf",
-        "sha512": "a85209de65af7999b29af850e05ad3a045c208a005ec3a7e4e66a58f1c9d90fda501ba80a6245209a4aad856ee053c21c4f679efe8c02981746e907915e31fe1"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/e0bNACJD/versions/pHEgQQUE/SereneSeasons-neoforge-1.21.1-10.1.0.9.jar"
-      ],
-      "fileSize": 163020
-    },
-    {
       "path": "mods/ToughAsNails-neoforge-1.21.1-10.1.0.13.jar",
       "hashes": {
         "sha1": "38046bbfcd35cb1eb2bd17d9a9c3428b9750a82a",
@@ -855,6 +844,149 @@
         "https://mediafilez.forgecdn.net/files/8618/833/aeroschematicfix-1.0.0.jar"
       ],
       "fileSize": 3402
+    },
+    {
+      "path": "mods/Create_Warnautics-1.2.1-mc.1.21.1.jar",
+      "hashes": {
+        "sha1": "c74a00403b205606b80d82c32b7652b6fef4a015",
+        "sha512": "5362b28baed73059e58755fc4a6969ba53a7f537b17690a6d22311deca2a4ea4b5013be53380fea4e573ccdaab982fcc8618965c6c602b75415074a6575552ad"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/9641/137/Create_Warnautics-1.2.1-mc.1.21.1.jar"
+      ],
+      "fileSize": 3611692
+    },
+    {
+      "path": "mods/EclipticSeasons-1.21.1-neoforge-0.15.5.1.jar",
+      "hashes": {
+        "sha1": "e8617446b332aff51b838478b654c42f7921a9cb",
+        "sha512": "b9773b6c3152babcf46735f1fc7ceeb4efd4adfc2c15df348a3da57322d317765be4c44bdccb5bbb7430665496f3af87162a1e704d4eadbf61f580091aea0f30"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ofdM7yJE/versions/ReqQpW6c/EclipticSeasons-1.21.1-neoforge-0.15.5.1.jar"
+      ],
+      "fileSize": 10329975
+    },
+    {
+      "path": "mods/Kiwi-1.21.1-NeoForge-15.8.7.jar",
+      "hashes": {
+        "sha1": "d5c1d9f814bf146459f6e5e169c744c3e5bc184e",
+        "sha512": "d01c347febcb3d77bbfd2f44f38a80afbf4cf0b72a2aaa5d1875a38cbcd78be5a263fae4f63685256ea29c5f5f5d0f1c46892e2c78c4c1204863415dec9f4151"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ufdDoWPd/versions/tfwJWC8g/Kiwi-1.21.1-NeoForge-15.8.7.jar"
+      ],
+      "fileSize": 1539578
+    },
+    {
+      "path": "mods/SnowRealMagic-1.21.1-NeoForge-12.2.8.jar",
+      "hashes": {
+        "sha1": "665b4e8130f906f66fbd95c9bc715ab69fc92b76",
+        "sha512": "a32cedaf09a9a952a8114fd63766105dd7ee510ea263c6083fbf147bb35da46b84b88827355a2719a358c6728382e75744625078698e826c3ac3389cb100d611"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/iJNje1E8/versions/zzSKIpOy/SnowRealMagic-1.21.1-NeoForge-12.2.8.jar"
+      ],
+      "fileSize": 3911534
+    },
+    {
+      "path": "mods/cbc_going_ballistic-0.3.3.jar",
+      "hashes": {
+        "sha1": "e111a251788801bccb84013c658a2205e958a49e",
+        "sha512": "5cdff917ad47a538998b4b0852185e91bf6c329133a294d0c0dc1b43b81568f38b03c7352e23abca4abf65e49960a513217eb8c691d640c4583976fe8d41d8c4"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/xxaCKdq3/versions/jZYqOybZ/cbc_going_ballistic-0.3.3.jar"
+      ],
+      "fileSize": 214838
+    },
+    {
+      "path": "mods/cloth-config-15.0.140-neoforge.jar",
+      "hashes": {
+        "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
+        "sha512": "aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar"
+      ],
+      "fileSize": 1163890
+    },
+    {
+      "path": "mods/create_aero_radar-0.1.1-1.21.1.jar",
+      "hashes": {
+        "sha1": "1e06a12c5e257eebb2fef971b02d3593d8d51b52",
+        "sha512": "743fb4f8051eb1f361455e125383e67b7681e979d082f75b89fc3c4f1c818727651a6962274edf56aaf8dbcef567ca74d85ae0ea69a52dfdfd51c91afad88da6"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Gxj4Ihed/versions/uDnC1TSw/create_aero_radar-0.1.1-1.21.1.jar"
+      ],
+      "fileSize": 160220
+    },
+    {
+      "path": "mods/create_radar-5.1.3-1.21.1.jar",
+      "hashes": {
+        "sha1": "97223db64a0521016b4e906be02dc919cb60019e",
+        "sha512": "ec7901d75bf16ca6c1f0507840a0d8e65629e67940b4959401d776b68e45ef3c4e07c329a2507cb9ec70eb1ea4e1bbaf84435585e28e04acc40ce08f0313802a"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/BLu2Yqfq/versions/ayKJWhGv/create_radar-5.1.3-1.21.1.jar"
+      ],
+      "fileSize": 5736688
+    },
+    {
+      "path": "mods/createbigcannons-5.11.7+mc.1.21.1.jar",
+      "hashes": {
+        "sha1": "c90ee0b2142e2c58d233e150cb3a24c7cb07eb2d",
+        "sha512": "24f414dfbb973a0f4d9c9b2aa059edc7bed4d23b4f39eb1f7d23a1d6b437e3b5d64cca6e4b85ff7eb2815743fa711d54ad652bffe96d1eb1234544716006440d"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/GWp4jCJj/versions/bOiDu0LS/createbigcannons-5.11.7%2Bmc.1.21.1.jar"
+      ],
+      "fileSize": 3771506
+    },
+    {
+      "path": "mods/ecliptic-seasons-serene-api-bridge-1.21.1-neoforge-10.1.0.3-patch11-1.jar",
+      "hashes": {
+        "sha1": "370b428a00a0f15da161355f1b0585d2b2f3d87e",
+        "sha512": "d5c852bd90c9964d2f25767241203d54808f99210035f2db71bc33eda3a21a835885c105a9749a04062aa44a23954aaa90a285db47469a182a65f482dbaf419f"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/8828/410/ecliptic-seasons-serene-api-bridge-1.21.1-neoforge-10.1.0.3-patch11-1.jar"
+      ],
+      "fileSize": 52328
+    },
+    {
+      "path": "mods/immersivesnow-1.21.1-1.4.0.jar",
+      "hashes": {
+        "sha1": "46d3f58e9ec65ddb2d7c6200b6c6089681fdf703",
+        "sha512": "69a2fa9a0fa8dc7285fa2c067f6f26e9184ad27d3537c7f92f2004d3f50438380644bd31862500af9dbb07b076041ec5ea890b8b62492f05e6e6ae5677b3469a"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/mQdEVqSA/versions/Of60m2yB/immersivesnow-1.21.1-1.4.0.jar"
+      ],
+      "fileSize": 37671
+    },
+    {
+      "path": "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+      "hashes": {
+        "sha1": "ec2e4996f8bee8714173e603e379fef8a6901765",
+        "sha512": "6d64c84505a5a8fbb96d106603065465c5a2314ec09636900c5c1a31014c12fa68f1a41e758313cbf0d6f95d9a1f53bd67339020f7d8db0e184c23f66aee0330"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/B3pb093D/versions/hZ6B2Z0x/ritchiesprojectilelib-2.1.2%2Bmc.1.21.1-neoforge.jar"
+      ],
+      "fileSize": 76369
+    },
+    {
+      "path": "mods/sentrymechanicalarm-neoforge-1.21.1-1.4.0-alpha.49.jar",
+      "hashes": {
+        "sha1": "b5a21ed3fc54a243d7974d3dad0aa4ff490f037c",
+        "sha512": "58356ec34dbff5a2dd6b47663db83a548cf265fecb08da90ab39e0867e184a7365896d4834d8698835c098740f0b849ded106655b080eac615f556126cad4845"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/9696/788/sentrymechanicalarm-neoforge-1.21.1-1.4.0-alpha.49.jar"
+      ],
+      "fileSize": 806824
     }
   ],
   "overrides": "overrides"

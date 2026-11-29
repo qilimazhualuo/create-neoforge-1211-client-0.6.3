@@ -1,0 +1,229 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "04_restaurant"
+	group: "C6FD3EC1FE1391C7"
+	icon: {
+		id: "minecraft:emerald"
+	}
+	id: "A38BDA48071C5458"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ ]
+			description: [ "&6赚钱玩法有两条（可以一起玩）：&r" "" "&e1. 下单了！Order To Cook&r" "菜单牌挂菜 → 接单机收单 → 堂食/外卖客人 → 餐厅货币升级。" "" "&a2. 契约与盛宴 Contracts & Feasts&r" "契约板接村民订单，做完交单换 &2绿宝石&r，再去村民那买东西。" "" "厨房还是农夫乐事 / 沉浸农艺那套锅灶。" ]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "AE471341BAC92B01"
+			rewards: [
+				{
+					count: 8
+					id: "EACE09CD85589B96"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "EE34B0C4C211E65D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			subtitle: [ "两条赚钱线" ]
+			tasks: [
+				{
+					id: "F458B3589E3E3CAE"
+					type: "checkmark"
+				}
+			]
+			title: "开业构想"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "AE471341BAC92B01" ]
+			description: [ "在 &eOrder To Cook&r 里做出菜单牌（Sign Board），" "把你想卖的食物放上去，接单机才会按菜单出单。" ]
+			icon: {
+				id: "minecraft:oak_sign"
+			}
+			id: "BA58840B918947B9"
+			rewards: [
+				{
+					id: "97DBD40BF810790F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "Sign Board / 菜单牌" ]
+			tasks: [
+				{
+					id: "1A97C26EA6EAF23C"
+					type: "checkmark"
+				}
+			]
+			title: "挂出菜单"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "AE471341BAC92B01" ]
+			description: [ "放置接单机（Order Machine）。" "可接堂食、外卖、加急、上门客人等订单——挑着接就行。" ]
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "72DEDA0DA8E933A8"
+			rewards: [
+				{
+					id: "2B78946E50F96C85"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "餐厅心脏" ]
+			tasks: [
+				{
+					id: "C8419BFB4E14673E"
+					type: "checkmark"
+				}
+			]
+			title: "接单机就位"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [ "BA58840B918947B9" "72DEDA0DA8E933A8" ]
+			description: [ "接一单 → 按要求做好菜 → 操作台装盘或打包 → 交给客人。" "完成第一单后勾选。赚到的货币用来升级餐厅。" ]
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
+			id: "D26EAA33D8EB808D"
+			rewards: [
+				{
+					count: 16
+					id: "6F11C462F40A25D7"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6D365C98E9510F48"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "装盘/打包交给客人" ]
+			tasks: [
+				{
+					id: "652962873225696E"
+					type: "checkmark"
+				}
+			]
+			title: "完成第一单"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "AE471341BAC92B01" ]
+			description: [ "合成并放置 &a契约板&r（Contracts & Feasts）。" "村庄里也可能自然生成。接订单、做菜、交单换绿宝石。" ]
+			icon: {
+				id: "minecraft:item_frame"
+			}
+			id: "B86D4C741CE21016"
+			rewards: [
+				{
+					id: "674A3239C5C9CE9C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "村民也要吃饭" ]
+			tasks: [
+				{
+					id: "6123A5DAF2F09722"
+					type: "checkmark"
+				}
+			]
+			title: "契约板"
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [ "B86D4C741CE21016" ]
+			description: [ "用契约板赚到的绿宝石，去找农民/屠夫/工具匠买种子、肉、工具。" "买到任意东西后勾选。" ]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "EEEADBB72230FBF6"
+			rewards: [
+				{
+					count: 8
+					id: "806F093DA691BB11"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "11F7D367DD2FC0BA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "拿钱去村民那买" ]
+			tasks: [
+				{
+					id: "FF011A47AD8CE528"
+					type: "checkmark"
+				}
+			]
+			title: "绿宝石购物"
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [ "D26EAA33D8EB808D" ]
+			description: [ "用餐厅系统连续完成至少 3 单（堂食或外卖都行）。" ]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "6DD8D953227AD577"
+			rewards: [
+				{
+					count: 1
+					id: "94C6F22FD5BFCFCB"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "54B9EF160F348150"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: [ "连做三单" ]
+			tasks: [
+				{
+					id: "67843E4D62274BC2"
+					type: "checkmark"
+				}
+			]
+			title: "忙碌的一晚"
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [ "种地做饭 → 卖给客人 → 赚钱购物" ]
+	title: "开餐厅"
+}

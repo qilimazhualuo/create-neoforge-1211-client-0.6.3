@@ -1,0 +1,244 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "03_brew"
+	group: "C6FD3EC1FE1391C7"
+	icon: {
+		id: "vinery:red_grape"
+	}
+	id: "3F21A44514AB4577"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ ]
+			description: [ "本包酿酒两条线：" "&a葡园酒香 Vinery&r（葡萄酒）" "&6酿酒坊 Brewery&r（啤酒/威士忌那套）" "" "先搞到红葡萄种子。" ]
+			icon: {
+				id: "vinery:red_grape_seeds"
+			}
+			id: "C7F87035712C91C8"
+			rewards: [
+				{
+					count: 4
+					id: "38FBBBDB9BBF6FEF"
+					item: {
+						count: 1
+						id: "vinery:white_grape_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "F55DE894BF50DEB4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: [ "葡园起步" ]
+			tasks: [
+				{
+					id: "3837559F1A8CEFE8"
+					item: {
+						count: 1
+						id: "vinery:red_grape_seeds"
+					}
+					type: "item"
+				}
+			]
+			title: "葡萄种子到手"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "C7F87035712C91C8" ]
+			description: [ "合成并准备葡萄藤杆，搭种植架。" ]
+			icon: {
+				id: "vinery:grapevine_stem"
+			}
+			id: "1FB11F927A21C519"
+			rewards: [
+				{
+					id: "AEA951697812DC30"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "给葡萄爬的架子" ]
+			tasks: [
+				{
+					id: "C123D99498DAB053"
+					item: {
+						count: 1
+						id: "vinery:grapevine_stem"
+					}
+					type: "item"
+				}
+			]
+			title: "立起葡萄藤杆"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [ "1FB11F927A21C519" ]
+			description: [ "种出并收获葡萄。" ]
+			icon: {
+				id: "vinery:red_grape"
+			}
+			id: "5A1F620BD577F23D"
+			rewards: [
+				{
+					id: "6CD744F627C51C13"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "红的白的都行" ]
+			tasks: [
+				{
+					id: "7114548577F0537D"
+					item: {
+						count: 1
+						id: "vinery:red_grape"
+					}
+					type: "item"
+				}
+			]
+			title: "摘一串葡萄"
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [ "5A1F620BD577F23D" ]
+			description: [ "把葡萄加工成葡萄汁。" ]
+			icon: {
+				id: "vinery:red_grapejuice"
+			}
+			id: "97A620670B5B2302"
+			rewards: [
+				{
+					id: "9A059897C96977D2"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "酒的前奏" ]
+			tasks: [
+				{
+					id: "1BF5C9FC31A70EED"
+					item: {
+						count: 1
+						id: "vinery:red_grapejuice"
+					}
+					type: "item"
+				}
+			]
+			title: "榨出葡萄汁"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "97A620670B5B2302" ]
+			description: [ "做出陈酿桶，开始把汁变成酒。" ]
+			icon: {
+				id: "vinery:fermentation_barrel"
+			}
+			id: "823E27EF33029C8E"
+			rewards: [
+				{
+					count: 4
+					id: "5100C0C07892849C"
+					item: {
+						count: 1
+						id: "vinery:wine_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "03E4A3ED7C993DC6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "时间是酿酒师的朋友" ]
+			tasks: [
+				{
+					id: "A6C96D0931AF88CD"
+					item: {
+						count: 1
+						id: "vinery:fermentation_barrel"
+					}
+					type: "item"
+				}
+			]
+			title: "陈酿桶就位"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "823E27EF33029C8E" ]
+			description: [ "酿出任意一瓶葡萄酒（红葡萄酒等）。" ]
+			icon: {
+				id: "vinery:red_wine"
+			}
+			id: "74A62D1A692166C5"
+			rewards: [
+				{
+					id: "BFF8F34F09DD0C3A"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "干杯" ]
+			tasks: [
+				{
+					id: "3C7DBCFD1E5752E9"
+					item: {
+						count: 1
+						id: "vinery:red_wine"
+					}
+					type: "item"
+				}
+			]
+			title: "第一瓶葡萄酒"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "5A1F620BD577F23D" ]
+			description: [ "&6Let's Do Brewery&r 负责啤酒/节庆酒线。" "做出酿造台或酿出第一杯啤酒后勾选。" "酒花、麦芽、铜壶按 JEI 配方走。" ]
+			icon: {
+				id: "minecraft:water_bucket"
+			}
+			id: "A8F0B006E648459B"
+			rewards: [
+				{
+					count: 16
+					id: "C133DD41C5048019"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "BB468877862E175B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "铜壶与酒花" ]
+			tasks: [
+				{
+					id: "D62629D9228D422F"
+					type: "checkmark"
+				}
+			]
+			title: "啤酒线：酿酒坊"
+			x: 4.0d
+			y: 2.5d
+		}
+	]
+	subtitle: [ "葡园酒香 + 酿酒坊" ]
+	title: "酿酒"
+}
