@@ -1,0 +1,432 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "03_kitchen"
+	group: "9B83C38EC1D2ED51"
+	icon: {
+		id: "farm_and_charm:cooking_pot"
+	}
+	id: "EE50F031C7839E05"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ "97783342BC4BFBA1" ]
+			description: [ "&b火炉&r 是糕点、面包的主工作台，自带输入 / 燃料 / 输出槽和内置配方书。" "更重要的是：它同时是 &e烹饪锅与烘焙机的热源&r。先立炉子，再谈别的。" "" "&7对应模组进度：厨师工作站。&r" ]
+			icon: {
+				id: "farm_and_charm:stove"
+			}
+			id: "E326DCC6EC83D5AF"
+			rewards: [
+				{
+					id: "06E9910F8AD3791B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "一切热食的起点" ]
+			tasks: [
+				{
+					id: "2707B916B34D98A6"
+					item: {
+						count: 1
+						id: "farm_and_charm:stove"
+					}
+					type: "item"
+				}
+				{
+					advancement: "farm_and_charm:main/place_stove"
+					criterion: ""
+					id: "6ABEFCA1383DC52A"
+					type: "advancement"
+				}
+			]
+			title: "厨师工作站"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "E326DCC6EC83D5AF" ]
+			description: [ "&b烹饪锅&r 需要 &6下方有热源&r（火炉、营火、灵魂营火、岩浆块，或农夫乐事的炉灶），还要在下方的容器槽放好容器（比如玻璃瓶）才会开工。" "一道菜约 30 秒。合成：5 铁锭 + 1 木锹。" "" "&7对应模组进度：宴会的准备。&r" ]
+			icon: {
+				id: "farm_and_charm:cooking_pot"
+			}
+			id: "6F5F3A3E3300878B"
+			rewards: [
+				{
+					id: "8E2CD47A69A02D4F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "锅要坐在火上" ]
+			tasks: [
+				{
+					id: "82192FE296D7EB48"
+					item: {
+						count: 1
+						id: "farm_and_charm:cooking_pot"
+					}
+					type: "item"
+				}
+				{
+					advancement: "farm_and_charm:main/place_cooking_pot"
+					criterion: ""
+					id: "7057386D51719EC7"
+					type: "advancement"
+				}
+			]
+			title: "宴会的准备"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "E326DCC6EC83D5AF" ]
+			description: [ "&b平底锅&r 负责煎炒类配方。和烹饪锅分工不同，别把两种锅搞混——沉浸农艺特意把 Let's Do 系列里重复的厨具合并整理了。" ]
+			icon: {
+				id: "farm_and_charm:cooking_pan"
+			}
+			id: "7C910B772FBE492A"
+			rewards: [
+				{
+					id: "136385253E9DF33E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "煎炒这一路" ]
+			tasks: [
+				{
+					id: "198E0130EBC96FE9"
+					item: {
+						count: 1
+						id: "farm_and_charm:cooking_pan"
+					}
+					type: "item"
+				}
+			]
+			title: "平底锅"
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "E326DCC6EC83D5AF" ]
+			description: [ "&b烘焙机&r 类似烹饪锅，但做的是大份菜肴，同样需要热源，耗时更长。烤鸡、烤羊腿、烤玉米都从这里出。" "" "&7对应模组进度：精彩的烧烤。&r" ]
+			icon: {
+				id: "farm_and_charm:roaster"
+			}
+			id: "85680D6D39678238"
+			rewards: [
+				{
+					id: "3D3D8F6828E3C1F4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "更大份、更慢一点" ]
+			tasks: [
+				{
+					id: "BCF9E3C3986C3E37"
+					item: {
+						count: 1
+						id: "farm_and_charm:roaster"
+					}
+					type: "item"
+				}
+				{
+					advancement: "farm_and_charm:main/place_roaster"
+					criterion: ""
+					id: "4C7A6C7C2154D77A"
+					type: "advancement"
+				}
+			]
+			title: "精彩的烧烤"
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [ "E326DCC6EC83D5AF" ]
+			description: [ "&b绞肉机&r 靠手摇曲柄工作：把材料放上去、摇动，成品从下方掉出来。既能剥树皮，也能做碎牛肉、玉米碎。" "它也是 &e肥料&r 的两个来源之一。" "" "&7对应模组进度：介绍·绞碎 I / II。&r" ]
+			icon: {
+				id: "farm_and_charm:mincer"
+			}
+			id: "FE5D378C1AD2D002"
+			rewards: [
+				{
+					id: "00540A2FEEA33E11"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "手动加工站" ]
+			tasks: [
+				{
+					id: "6DAC01E51EBAF7D2"
+					item: {
+						count: 1
+						id: "farm_and_charm:mincer"
+					}
+					type: "item"
+				}
+				{
+					advancement: "farm_and_charm:main/introduction_mincing"
+					criterion: ""
+					id: "61EACF158373CC94"
+					type: "advancement"
+				}
+			]
+			title: "绞肉机与摇柄"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [ "E326DCC6EC83D5AF" ]
+			description: [ "&b混合碗&r 没有 GUI：把材料直接丢进去，按规定顺序搅拌，就能做出面团、麦片、沙拉。" "沉浸农艺里最「手工」的一台设备，也是面粉线的入口。" ]
+			icon: {
+				id: "farm_and_charm:crafting_bowl"
+			}
+			id: "644966A0F6A41E06"
+			rewards: [
+				{
+					id: "A3A2A17CDDFE1083"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "没有界面的合成" ]
+			tasks: [
+				{
+					id: "12BF095A432B87C8"
+					item: {
+						count: 1
+						id: "farm_and_charm:crafting_bowl"
+					}
+					type: "item"
+				}
+			]
+			title: "边搅边做"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "FE5D378C1AD2D002" ]
+			description: [ "&b筒仓&r 能风干并储存作物，右键放物品、开合舱门控制风干与自动卸料；搭得越大，容量和风干速度越高。" "把骨粉放进去，是模组教你的第一堂「风干」课，也是肥料的另一条产线。" "" "&7对应模组进度：介绍·风干 I。&r" ]
+			icon: {
+				id: "farm_and_charm:silo_wood"
+			}
+			id: "9388DC1A72DD37C9"
+			rewards: [
+				{
+					id: "25E12A88E852A908"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "筒仓" ]
+			tasks: [
+				{
+					id: "90063D4C68E18AB4"
+					item: {
+						count: 1
+						id: "farm_and_charm:silo_wood"
+					}
+					type: "item"
+				}
+				{
+					advancement: "farm_and_charm:main/introduction_drying"
+					criterion: ""
+					id: "00A7F231FBE52EDF"
+					type: "advancement"
+				}
+			]
+			title: "风干与储藏"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [ "6F5F3A3E3300878B" ]
+			description: [ "用烹饪锅做出三道基础菜：&e大麦汤、番茄浓汤、洋葱汤&r。" "沉浸农艺的菜肴普遍带额外效果（饱腹、美餐、筵席等），不只是回饥饿值那么简单。" ]
+			icon: {
+				id: "farm_and_charm:barley_soup"
+			}
+			id: "5816CA550686626A"
+			rewards: [
+				{
+					count: 4
+					id: "A25B9493789F1CA5"
+					item: {
+						count: 1
+						id: "minecraft:bowl"
+					}
+					type: "item"
+				}
+				{
+					id: "E0E6BDB6DEC9B2A4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "把菜园端上桌" ]
+			tasks: [
+				{
+					id: "AF28ECF791195C99"
+					item: {
+						count: 1
+						id: "farm_and_charm:barley_soup"
+					}
+					type: "item"
+				}
+				{
+					id: "AFB0A0C12EFDFAF0"
+					item: {
+						count: 1
+						id: "farm_and_charm:simple_tomato_soup"
+					}
+					type: "item"
+				}
+				{
+					id: "48849E228297726E"
+					item: {
+						count: 1
+						id: "farm_and_charm:onion_soup"
+					}
+					type: "item"
+				}
+			]
+			title: "第一锅汤"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "644966A0F6A41E06" "9388DC1A72DD37C9" ]
+			description: [ "谷物经筒仓 / 绞肉机加工成 &b面粉&r，混合碗里加水揉成 &b面团&r，再配 &b酵母&r 进火炉。" "这条线是后面农夫面包、燕麦饼、意面的前置，先备齐三样。" ]
+			icon: {
+				id: "farm_and_charm:flour"
+			}
+			id: "25BA1AF7D570BC80"
+			rewards: [
+				{
+					id: "A1CBB0602DA2BA0D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "面粉线" ]
+			tasks: [
+				{
+					id: "E831FD17B5D0A232"
+					item: {
+						count: 1
+						id: "farm_and_charm:flour"
+					}
+					type: "item"
+				}
+				{
+					id: "E630D5134F012EB1"
+					item: {
+						count: 1
+						id: "farm_and_charm:dough"
+					}
+					type: "item"
+				}
+				{
+					id: "7ACD522D5D85A83A"
+					item: {
+						count: 1
+						id: "farm_and_charm:yeast"
+					}
+					type: "item"
+				}
+			]
+			title: "从麦子到面团"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "6F5F3A3E3300878B" ]
+			description: [ "茶用烹饪锅煮，再用茶壶分装成杯。&e草莓果茶、荨麻叶茶、车前叶茶&r 三种都试一遍。" "窗台上正好摆得下两朵小花，厨房也算完工了。" ]
+			icon: {
+				id: "farm_and_charm:strawberry_tea_cup"
+			}
+			id: "B87ED23F16A064B6"
+			rewards: [
+				{
+					id: "E3A69D0DD946DCF4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "茶壶与杯子" ]
+			tasks: [
+				{
+					id: "52F56D903A23DD41"
+					item: {
+						count: 1
+						id: "farm_and_charm:strawberry_tea_cup"
+					}
+					type: "item"
+				}
+				{
+					id: "BF04C085A14F6203"
+					item: {
+						count: 1
+						id: "farm_and_charm:nettle_tea_cup"
+					}
+					type: "item"
+				}
+				{
+					id: "851B167CE5980F6A"
+					item: {
+						count: 1
+						id: "farm_and_charm:ribwort_tea_cup"
+					}
+					type: "item"
+				}
+			]
+			title: "午后的茶"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "5816CA550686626A" "25BA1AF7D570BC80" "B87ED23F16A064B6" ]
+			description: [ "沉浸农艺的很多菜能 &6直接摆到地上当方块&r，可以反复吃，回复的饥饿与饱和度比拿在手里更高。" "摆出 &e农夫面包&r 和 &e奶奶的草莓蛋糕&r，给自己的农舍开一次伙。" ]
+			icon: {
+				id: "farm_and_charm:farmers_bread_block"
+			}
+			id: "B7184198BECBCCFA"
+			rewards: [
+				{
+					id: "4FE1DE922213E398"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: [ "可以放地上的菜" ]
+			tasks: [
+				{
+					id: "3F2BE6EDCC87BE32"
+					item: {
+						count: 1
+						id: "farm_and_charm:farmers_bread_block"
+					}
+					type: "item"
+				}
+				{
+					id: "CA668F0ED39881F2"
+					item: {
+						count: 1
+						id: "farm_and_charm:grandmothers_strawberry_cake_block"
+					}
+					type: "item"
+				}
+			]
+			title: "摆一桌"
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [ "把收成变成一桌菜" ]
+	title: "第三章 · 灶台与炊烟"
+}

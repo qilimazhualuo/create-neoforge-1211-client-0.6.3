@@ -1,0 +1,5 @@
+# 整合包默认语言：简体中文（玩家可在游戏里再改）
+version:3839
+lang:zh_cn
+skipMultiplayerWarning:true
+tutorialStep:none

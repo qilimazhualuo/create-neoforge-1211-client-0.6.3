@@ -1,0 +1,14 @@
+# 同步副本：实际生效的是实例根目录 config/bandedworld-common.toml
+
+[origin]
+	latitude = 34.2617
+	longitude = 108.9425
+
+[proxy]
+	enabled = true
+	host = "127.0.0.1"
+	port = 7890
+
+[sleep]
+	overrideEnabled = true
+	playersSleepingPercentage = 0

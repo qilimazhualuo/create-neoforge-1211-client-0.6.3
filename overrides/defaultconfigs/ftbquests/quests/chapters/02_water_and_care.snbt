@@ -1,0 +1,270 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "02_water_and_care"
+	group: "9B83C38EC1D2ED51"
+	icon: {
+		id: "farm_and_charm:water_sprinkler"
+	}
+	id: "03585E8B3B98535C"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ "8704CF7144DC3A40" ]
+			description: [ "&b洒水器&r 是沉浸农艺本体自带的方块，&c不需要额外装任何洒水器 mod&r。" "它能灌溉 &e半径 8 格&r 的耕地（水源 4 格）、&6无需补水&r、&6下雨会自动停机&r，模型还会一直转着喷水花。" "合成：2 铁锭 + 6 木板 + 1 水桶。放在田中央，就不要再挖水渠了。" "" "&7对应模组进度：飞溅和洒落（上游：餐铃在召唤）。&r" ]
+			icon: {
+				id: "farm_and_charm:water_sprinkler"
+			}
+			id: "CA4ED043EE73A60B"
+			rewards: [
+				{
+					count: 4
+					id: "AF55E698DFB14265"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "45175C6E58B68600"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: [ "沉浸农艺自带的洒水器" ]
+			tasks: [
+				{
+					id: "204AD87450AD2E51"
+					item: {
+						count: 1
+						id: "farm_and_charm:water_sprinkler"
+					}
+					type: "item"
+				}
+				{
+					advancement: "farm_and_charm:main/place_water_sprinkler"
+					criterion: ""
+					id: "A6011916BAB4937B"
+					type: "advancement"
+				}
+			]
+			title: "飞溅和洒落"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "CA4ED043EE73A60B" ]
+			description: [ "现在你有了肥沃泥土，试试 &e对它使用干草叉&r。" "这是沉浸农艺里最省骨粉的一招：一次动作，周围作物一起长。" "" "&7对应模组进度：完美的干草叉。&r" ]
+			icon: {
+				id: "farm_and_charm:pitchfork"
+			}
+			id: "272F8C98BC184C03"
+			rewards: [
+				{
+					id: "26086820C4FC6274"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "一片地，一次催熟" ]
+			tasks: [
+				{
+					advancement: "farm_and_charm:main/use_pitchfork_on_fertilized_soil"
+					criterion: ""
+					id: "E0B7276E3F465F11"
+					type: "advancement"
+				}
+			]
+			title: "完美的干草叉"
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "CA4ED043EE73A60B" ]
+			description: [ "&6稻草人&r 不是随便就能做的：它是模组给「做出大量食物」的 &e里程碑奖励&r。" "放在田边，会给 &6周围种子提供生长速度加成&r——和洒水器、肥沃耕地叠在一起，就是本包前期的产能核心。" "合成线索：木棍 + 大麦捆 + 稻草人。" ]
+			icon: {
+				id: "farm_and_charm:scarecrow"
+			}
+			id: "A1D14962996E3248"
+			rewards: [
+				{
+					id: "F53041896DCBE4FA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "做满一桌菜的奖赏" ]
+			tasks: [
+				{
+					id: "2D325590EA995715"
+					item: {
+						count: 1
+						id: "farm_and_charm:scarecrow"
+					}
+					type: "item"
+				}
+			]
+			title: "田里的守望者"
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [ "CA4ED043EE73A60B" ]
+			description: [ "&b食槽&r 最多放四种种子，附近的动物会自己过来进食并进入可繁殖状态，&6不挑种子种类&r。" "把畜牧从「追着喂」变成「摆着就行」。这一步也是洒水器进度的上游。" "" "&7对应模组进度：餐铃在召唤。&r" ]
+			icon: {
+				id: "farm_and_charm:feeding_trough"
+			}
+			id: "6B29BB3536962B7C"
+			rewards: [
+				{
+					id: "66CE07F1B10AFFE5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			subtitle: [ "让牲口自己来吃" ]
+			tasks: [
+				{
+					id: "434A78403DB261AF"
+					item: {
+						count: 1
+						id: "farm_and_charm:feeding_trough"
+					}
+					type: "item"
+				}
+				{
+					advancement: "farm_and_charm:main/place_feeding_trough"
+					criterion: ""
+					id: "2DBA85F516D9EA6F"
+					type: "advancement"
+				}
+			]
+			title: "餐铃在召唤"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "6B29BB3536962B7C" ]
+			description: [ "沉浸农艺的宠物食品各带效果：&e鸡饲料&r 加快产蛋与掉羽毛（咯咯）、&e狗粮&r 提升狼的攻击与击退抗性、&e猫粮&r 提高驯服几率、&e马饲料&r 加速度与跳跃。" "做出这四种，农场就真的有人帮忙看着了。" ]
+			icon: {
+				id: "farm_and_charm:chicken_feed"
+			}
+			id: "45BC03D72FA2B0BB"
+			rewards: [
+				{
+					id: "471382622DE8A4C7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "不止是喂饱" ]
+			tasks: [
+				{
+					id: "FF979383DC0E1BE2"
+					item: {
+						count: 1
+						id: "farm_and_charm:chicken_feed"
+					}
+					type: "item"
+				}
+				{
+					id: "63E91D099864CCB0"
+					item: {
+						count: 1
+						id: "farm_and_charm:dog_food"
+					}
+					type: "item"
+				}
+				{
+					id: "21AC60885E32C16D"
+					item: {
+						count: 1
+						id: "farm_and_charm:cat_food"
+					}
+					type: "item"
+				}
+				{
+					id: "9728CE392CBABE95"
+					item: {
+						count: 1
+						id: "farm_and_charm:horse_fodder"
+					}
+					type: "item"
+				}
+			]
+			title: "四脚伙伴"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "6B29BB3536962B7C" ]
+			description: [ "&b犁车&r 拖过草地就能直接翻成耕地，适合开大片田；&b供应推车&r 开过成熟作物会顺手把掉落物收进车里。" "两辆车都能用热键挂接 / 拾起 / 开箱。机械动力进场之前，这就是你的第一批「自动化」。" ]
+			icon: {
+				id: "farm_and_charm:supply_cart"
+			}
+			id: "FFB011B383006032"
+			rewards: [
+				{
+					id: "A86EE54EC929BD70"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "犁地与收成" ]
+			tasks: [
+				{
+					id: "576B7C8E667D78C7"
+					item: {
+						count: 1
+						id: "farm_and_charm:plow"
+					}
+					type: "item"
+				}
+				{
+					id: "E22DEB1FA84E073B"
+					item: {
+						count: 1
+						id: "farm_and_charm:supply_cart"
+					}
+					type: "item"
+				}
+			]
+			title: "下地干活的两辆车"
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [ "CA4ED043EE73A60B" "A1D14962996E3248" ]
+			description: [ "&6齿轮与麦穗 Create Ratatouille&r 给机械动力加了 &b灌溉塔&r 与 &b催熟机&r：接上应力和流体，就能把洒水器这套逻辑放大成产线级方案。" "本包已装该附属。&7这一条是引导型勾选任务：等到启动实测、确认灌溉塔的确切物品 ID 后，会换成自动判定。&r" "" "目标：用应力驱动一座灌溉设施，覆盖至少一整块肥沃耕地。" ]
+			icon: {
+				id: "minecraft:water_bucket"
+			}
+			id: "7489C09902DA6D7C"
+			rewards: [
+				{
+					id: "3C7E99D1CAF06E47"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: [ "从洒水器到灌溉塔" ]
+			tasks: [
+				{
+					id: "FC59E314E871F355"
+					type: "checkmark"
+				}
+			]
+			title: "让机械接管灌溉"
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [ "让田自己长，让别人替你看着" ]
+	title: "第二章 · 水、稻草人与牲口"
+}

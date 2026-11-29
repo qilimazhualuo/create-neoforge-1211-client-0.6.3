@@ -1,0 +1,18 @@
+# Banded World 通用配置（服务端 / 单机路径：config/bandedworld-common.toml）
+
+[origin]
+	# Minecraft (0, 0) = 这里的真实经纬度。默认西安钟楼附近。
+	# M3 拉 TIF 时按此做局部原点，XZ 约 1 格 = 1 米（+X 东，+Z 南）。
+	latitude = 34.2617
+	longitude = 108.9425
+
+[proxy]
+	# 仅给 Tellus/TIF 等地形数据下载用，不会写入 JVM 全局 http(s).proxy*
+	enabled = true
+	host = "127.0.0.1"
+	port = 7890
+
+[sleep]
+	overrideEnabled = true
+	# 0 = 只要有人睡觉就过夜
+	playersSleepingPercentage = 0

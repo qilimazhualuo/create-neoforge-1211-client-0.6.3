@@ -1,0 +1,219 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "05_harvest"
+	group: "B67AE674F603F7C8"
+	icon: {
+		id: "farm_and_charm:grandmothers_strawberry_cake_block"
+	}
+	id: "CB7C32611FC44083"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ "40E570F330FFE260" ]
+			description: [ "第一章攒下的种子，现在该有回响了。收齐沉浸农艺的七种主要作物。" "&7提示：葡园酒香、玉食俱馩等 Let's Do 系列附属还在第二阶段候选中，本包已装官方兼容桥 Let's Do Addon Compat 以避免作物重复。&r" ]
+			icon: {
+				id: "farm_and_charm:corn"
+			}
+			id: "008D700DCBB1F1E4"
+			rewards: [
+				{
+					id: "0DEEE932A76DCCD4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: [ "把菜园种满" ]
+			tasks: [
+				{
+					id: "02150AC50329F11E"
+					item: {
+						count: 1
+						id: "farm_and_charm:barley"
+					}
+					type: "item"
+				}
+				{
+					id: "5DAA7F7FC264D995"
+					item: {
+						count: 1
+						id: "farm_and_charm:oat"
+					}
+					type: "item"
+				}
+				{
+					id: "D39957029F7C666A"
+					item: {
+						count: 1
+						id: "farm_and_charm:corn"
+					}
+					type: "item"
+				}
+				{
+					id: "2240A21BC09CE9D9"
+					item: {
+						count: 1
+						id: "farm_and_charm:tomato"
+					}
+					type: "item"
+				}
+				{
+					id: "BFAE54C9817988A9"
+					item: {
+						count: 1
+						id: "farm_and_charm:strawberry"
+					}
+					type: "item"
+				}
+				{
+					id: "32E38C2199F7A9B7"
+					item: {
+						count: 1
+						id: "farm_and_charm:lettuce"
+					}
+					type: "item"
+				}
+				{
+					id: "CA519F8B18768916"
+					item: {
+						count: 1
+						id: "farm_and_charm:onion"
+					}
+					type: "item"
+				}
+			]
+			title: "五谷丰登"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "B7184198BECBCCFA" ]
+			description: [ "把第三章的厨房开到最大火：&e农夫早餐、填馅鸡、烤玉米&r。" "食物方块摆出来能吃很多次，宴客或长线探索前囤一桌很划算。" ]
+			icon: {
+				id: "farm_and_charm:farmers_breakfast_block"
+			}
+			id: "BFFE8EEAE8F84BDC"
+			rewards: [
+				{
+					id: "4B2E9A5BB7F0027D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: [ "摆得出的三道硬菜" ]
+			tasks: [
+				{
+					id: "E78A0A9A712A58CB"
+					item: {
+						count: 1
+						id: "farm_and_charm:farmers_breakfast_block"
+					}
+					type: "item"
+				}
+				{
+					id: "A4FF1453F23F3773"
+					item: {
+						count: 1
+						id: "farm_and_charm:stuffed_chicken_block"
+					}
+					type: "item"
+				}
+				{
+					id: "D29C9486ED784C73"
+					item: {
+						count: 1
+						id: "farm_and_charm:roasted_corn_block"
+					}
+					type: "item"
+				}
+			]
+			title: "一桌筵席"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "BFFE8EEAE8F84BDC" ]
+			description: [ "沉浸农艺给食物塞了一整套效果：&6饱腹&r（减缓掉饥饿）、&6美餐&r（持续回饥饿 / 回血）、&6筵席&r（两者兼具）、&6小憩&r（经验加成）、&6甜点&r（属性提升，可叠 10 层）、&6农夫的祝福&r（清除负面效果）、&6奶奶的祝福&r（再加幸运 II）。" "&7引导型勾选任务：状态效果无法用物品 ID 自动判定。&r" "" "目标：同时吃到「筵席」和「农夫的祝福」两种效果。" ]
+			icon: {
+				id: "farm_and_charm:oatmeal_with_strawberries"
+			}
+			id: "1171B684DE524604"
+			rewards: [
+				{
+					id: "90454E3D692BBE01"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: [ "吃出来的状态效果" ]
+			tasks: [
+				{
+					id: "4C31DF9599480F4A"
+					type: "checkmark"
+				}
+			]
+			title: "农夫的祝福"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "BFFE8EEAE8F84BDC" "008D700DCBB1F1E4" ]
+			description: [ "模组自带的终极进度：&6制作每一种沉浸农艺的菜肴&r。" "把烹饪锅、烘焙机、火炉、平底锅、混合碗、绞肉机全部用透，才算真正读完这本农书。" "" "&7对应模组进度：大厨清单（同组还有 厨艺征服者 / 烘焙小厨王 / 烘焙如火如荼）。&r" ]
+			icon: {
+				id: "farm_and_charm:goulash"
+			}
+			id: "5E16970D0139ADC0"
+			rewards: [
+				{
+					id: "78273F319C5E1EB7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: [ "沉浸农艺的终点" ]
+			tasks: [
+				{
+					advancement: "farm_and_charm:main/make_everything"
+					criterion: ""
+					id: "049680B6D93309D2"
+					type: "advancement"
+				}
+			]
+			title: "大厨清单"
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [ "5E16970D0139ADC0" "BC1997D718813DF2" ]
+			description: [ "从野生大麦到会飞的农场，这本书到此为止。" "&7后续可选：葡园酒香 / 玉食俱馩已装入本包；盛节精酿、馥郁烘焙、烛火晚宴等 Let's Do 系列仍在候选中，加入前需重跑前置冲突检查。&r" "" "去把收割线接上货舱吧。" ]
+			icon: {
+				id: "farm_and_charm:scarecrow"
+			}
+			id: "576EB0FB514B2B35"
+			rewards: [
+				{
+					id: "099912382536D59A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: [ "完结，也是下一季的开始" ]
+			tasks: [
+				{
+					id: "5BF0E4FE55F0B817"
+					type: "checkmark"
+				}
+			]
+			title: "田还在，齿轮还在转"
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+	subtitle: [ "田还在，齿轮还在转" ]
+	title: "第五章 · 丰收"
+}
