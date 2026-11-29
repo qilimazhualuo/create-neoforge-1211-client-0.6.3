@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.6.5-client",
+  "versionId": "0.6.6-client",
   "name": "整合包1.21.1",
-  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签。",
+  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款。",
   "dependencies": {
     "minecraft": "1.21.1",
     "neoforge": "21.1.265"
@@ -547,6 +547,105 @@
         "https://mediafilez.forgecdn.net/files/9729/247/jei_plus_plus-1.1.0-1.21.1.jar"
       ],
       "fileSize": 416977
+    },
+    {
+      "path": "mods/FallingTree-1.21.1-1.21.1.11.jar",
+      "hashes": {
+        "sha1": "7e1b3ee0ba89b556d5a468797bb1b5f4e2b8ccb7",
+        "sha512": "21876b270ca40e3ad6168423f2aba04460f590be191c5558d53e4f542993efa6070589029cb3218557309b096cd920e4da65e53f19687b86c638ec6c342d83e5"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Fb4jn8m6/versions/wxGXaJMA/FallingTree-1.21.1-1.21.1.11.jar"
+      ],
+      "fileSize": 496356
+    },
+    {
+      "path": "mods/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+      "hashes": {
+        "sha1": "e3d4bb80a06f619be989ab529d0cd4e33e076943",
+        "sha512": "7a009ed163d03536fdfaee7b37cb1ec3073204dffcb06a683369aa88da8dbc3780b0ac69d466bb32a3ad9394c97b698d0fda676e1b4dd4edfc50ac5aa2283c32"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/s3dmwKy5/versions/S2TfWrZR/GlitchCore-neoforge-1.21.1-2.1.0.2.jar"
+      ],
+      "fileSize": 90717
+    },
+    {
+      "path": "mods/SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
+      "hashes": {
+        "sha1": "6b98eb4e64344bb8aba424187ed08bf04e59dccf",
+        "sha512": "a85209de65af7999b29af850e05ad3a045c208a005ec3a7e4e66a58f1c9d90fda501ba80a6245209a4aad856ee053c21c4f679efe8c02981746e907915e31fe1"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/e0bNACJD/versions/pHEgQQUE/SereneSeasons-neoforge-1.21.1-10.1.0.9.jar"
+      ],
+      "fileSize": 163020
+    },
+    {
+      "path": "mods/ToughAsNails-neoforge-1.21.1-10.1.0.13.jar",
+      "hashes": {
+        "sha1": "38046bbfcd35cb1eb2bd17d9a9c3428b9750a82a",
+        "sha512": "ee6984b6b97f9a4ee03103ea3caaaeb373bbd39eca5e4bd268f62c21e3e365c3ff91a707ab0f15b3352d0052d44d78903fab20ae6d9d259a4b19f1eb49954659"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ge1sOdFH/versions/mboAbksk/ToughAsNails-neoforge-1.21.1-10.1.0.13.jar"
+      ],
+      "fileSize": 429636
+    },
+    {
+      "path": "mods/create_submarine-3.4.8.jar",
+      "hashes": {
+        "sha1": "5c1ae9efd408e8be0d373b36e37a0416ba4b2a19",
+        "sha512": "5e573aee265da263ddf183dc809c5ccb4fdd2b9d66663ba1edde17df8152ee3cae65d7c89f756282bdf4bdce4d87c607df8eeccd20354a069aef95ca3ee2e6c7"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/mva5q4qZ/versions/ZL3n46XL/create_submarine-3.4.8.jar"
+      ],
+      "fileSize": 12435647
+    },
+    {
+      "path": "mods/farmerscontracts-1.0.3-neoforge-1.21.1.jar",
+      "hashes": {
+        "sha1": "b120c7f73463804ecb08409c0d0b073bcba8e31c",
+        "sha512": "8cc0cc437a2671a6459f9bc8c714d2d337bbc0f046c5eb7a3b7d453afcc842088f7021e1cf7d4905fe6a7a45fb1b4f43808a801b9a48aefffbd3f69d2590e9ba"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/1PHi8joa/versions/4eljQ0ro/farmerscontracts-1.0.3-neoforge-1.21.1.jar"
+      ],
+      "fileSize": 175112
+    },
+    {
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.5.jar",
+      "hashes": {
+        "sha1": "2fb214ad87ef129d260232f6786716b85e438d58",
+        "sha512": "1b49b43881834e6b048cfabf5464784dc381b20744c6a205702bd26f1b56b0f8efd44bc0fedd7ef2e4e3b32376df9eaf7142d3936b43cd5b7376e2fd9f865447"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/8BmcQJ2H/versions/fTQxFFMT/geckolib-neoforge-1.21.1-4.9.5.jar"
+      ],
+      "fileSize": 638963
+    },
+    {
+      "path": "mods/letsdo-brewery-neoforge-2.1.14.jar",
+      "hashes": {
+        "sha1": "5ea87ac890410b08046d3e003ee8564759d4ccb7",
+        "sha512": "d4a82f29d107c64eac3efadd8d604f4d388ff0b18102bb4d3ebd49745cc4765be21f74550071d01c97568a87f0574ea348655f74faba7feaf5a8a497520d3bb9"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/b7NV2plI/versions/fPV9Ioh1/letsdo-brewery-neoforge-2.1.14.jar"
+      ],
+      "fileSize": 1669304
+    },
+    {
+      "path": "mods/ordertocook-1.3.6-neoforge1.21.1.jar",
+      "hashes": {
+        "sha1": "363e91732d863b561daaae448a7f9fee7b38cde4",
+        "sha512": "0b3dff3e7b4ebdee3b0bf5d8f5803bc70d760e58a9971c7da78da07344ae71c46a02cb64715d2ebf49224fb103fe1af2d3b22ce6f0b0a922573c9da20411199f"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/SoAnzOY4/versions/2JGn0iYb/ordertocook-1.3.6-neoforge1.21.1.jar"
+      ],
+      "fileSize": 1300558
     }
   ],
   "overrides": "overrides"
