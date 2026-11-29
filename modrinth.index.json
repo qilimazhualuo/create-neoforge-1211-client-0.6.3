@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.6.4-client",
+  "versionId": "0.6.5-client",
   "name": "整合包1.21.1",
-  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等。",
+  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签。",
   "dependencies": {
     "minecraft": "1.21.1",
     "neoforge": "21.1.265"
@@ -492,6 +492,61 @@
         "https://mediafilez.forgecdn.net/files/9809/785/neiaddon-neoforge-1.21.1-1.3.5.jar"
       ],
       "fileSize": 944186
+    },
+    {
+      "path": "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+      "hashes": {
+        "sha1": "fd584167f1277aef5411a98a22390c65cabe6e07",
+        "sha512": "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar"
+      ],
+      "fileSize": 1451120
+    },
+    {
+      "path": "mods/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
+      "hashes": {
+        "sha1": "dd5b71bff42ce3f845afc9c3640d4f4f63ccdb1b",
+        "sha512": "3737a436143acc1c6f80d0633371dafb4e24026d585bf5afa80421e1d1d6bbd2243d040c43a70d6796377227c0762d058c27c2b16a3fb20d0c2602bd04ae2038"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/kfqD1JRw/versions/3646RfLS/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar"
+      ],
+      "fileSize": 76670
+    },
+    {
+      "path": "mods/sophisticatedcore-1.21.1-1.5.43.2504.jar",
+      "hashes": {
+        "sha1": "f85718b839c7d330a8b8574de759d7edf13da672",
+        "sha512": "873cdbfd318233c5a0c165e947e8cbe550cd9a843c69d0e7a3316960c62adf75eb52896c9d2c80403693ce28d4c2ecea11fff62fd2a79c5df7ccfe7094bf0f72"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/nmoqTijg/versions/h272jVeM/sophisticatedcore-1.21.1-1.5.43.2504.jar"
+      ],
+      "fileSize": 1856959
+    },
+    {
+      "path": "mods/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
+      "hashes": {
+        "sha1": "63a84fe0e3bb78fdaa55a0b2e6d97b00c3765d79",
+        "sha512": "827f9f09a645f21a12357729f43e1dd3629ab62c6413eac39bdea9f503a4fb1de4db9fc35dce64f74b0b6e5cdf2b7c8a5de46e66c30c75e35d3454947763a083"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/TyCTlI4b/versions/8YikAvYD/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar"
+      ],
+      "fileSize": 1272052
+    },
+    {
+      "path": "mods/jei_plus_plus-1.1.0-1.21.1.jar",
+      "hashes": {
+        "sha1": "3be4b95f04424d9162cf11c4b3b582cc6f7a806d",
+        "sha512": "e9a2fc3fa40a0fae0ba64d7bbb5e120c6e3a40ec94cffc83d1bd840d7cc29f5a8946fac5811ddce4bfb551465f1d0f27aa2613ed21654648aac87af21a718407"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/9729/247/jei_plus_plus-1.1.0-1.21.1.jar"
+      ],
+      "fileSize": 416977
     }
   ],
   "overrides": "overrides"
