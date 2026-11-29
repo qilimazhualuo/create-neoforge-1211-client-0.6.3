@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.6.12-client",
+  "versionId": "0.6.13-client",
   "name": "整合包1.21.1",
-  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）；含 Coastal Waves、Create Structures Arise/Rustic、Mobs TACZ；补 NeuroLib（Mobs TACZ 前置）；含 Create Tracks+ 履带（车轮用航空学）；含文礼 Civillis；含 Mouse Tweaks（拖拽转移）。",
+  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）；含 Coastal Waves、Create Structures Arise/Rustic、Mobs TACZ；补 NeuroLib（Mobs TACZ 前置）；含 Create Tracks+ 履带（车轮用航空学）；含文礼 Civillis；含 Mouse Tweaks（拖拽转移）；含 Open Together 连开门。",
   "dependencies": {
     "minecraft": "1.21.1",
     "neoforge": "21.1.265"
@@ -789,6 +789,17 @@
         "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar"
       ],
       "fileSize": 73938
+    },
+    {
+      "path": "mods/OpenTogether-v21.1.2-mc1.21.1-NeoForge.jar",
+      "hashes": {
+        "sha1": "f56ea5e1d51b203f42d9ed4b13190a58f308736d",
+        "sha512": "b712994a3de7c967f2a0f428ada176bcdb47abf09482233ed4477cf160fc6804509186e230806cb20b2c1abf8461823c2c6b9de17ed5916c8a5f391ec628a67a"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ssyvO6WG/versions/804hl1hL/OpenTogether-v21.1.2-mc1.21.1-NeoForge.jar"
+      ],
+      "fileSize": 60192
     }
   ],
   "overrides": "overrides"
