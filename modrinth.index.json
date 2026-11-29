@@ -481,6 +481,17 @@
         "https://cdn.modrinth.com/data/ssABRLvT/versions/YzQkuucp/resizeablesubtitles-neoforge-1.21.1-1.1.1.jar"
       ],
       "fileSize": 530853
+    },
+    {
+      "path": "mods/neiaddon-neoforge-1.21.1-1.3.5.jar",
+      "hashes": {
+        "sha1": "d14932b8fb8514bfa203e1eb0dce9a7ef2087656",
+        "sha512": "b62353f26cbec36e5af08f9162164710f422becd01caf2d00ca4931402b7c22fbb6769430e4f9aa938090b1a4e8c90845fb6f17b9bb82ce21b61f242fca2e4b8"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/9809/785/neiaddon-neoforge-1.21.1-1.3.5.jar"
+      ],
+      "fileSize": 944186
     }
   ],
   "overrides": "overrides"
