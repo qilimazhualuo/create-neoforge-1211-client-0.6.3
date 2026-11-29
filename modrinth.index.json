@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.6.8-client",
+  "versionId": "0.6.10-client",
   "name": "整合包1.21.1",
-  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）；含 Coastal Waves、Create Structures Arise/Rustic、Mobs TACZ。",
+  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）；含 Coastal Waves、Create Structures Arise/Rustic、Mobs TACZ；补 NeuroLib（Mobs TACZ 前置）；含 Create Tracks+ 履带（车轮用航空学）。",
   "dependencies": {
     "minecraft": "1.21.1",
     "neoforge": "21.1.265"
@@ -745,6 +745,28 @@
         "https://mediafilez.forgecdn.net/files/9569/861/mobstacz-1.1.0-2101.jar"
       ],
       "fileSize": 106539
+    },
+    {
+      "path": "mods/neurolib-0.3.3-1.21.1.jar",
+      "hashes": {
+        "sha1": "f7da6f42e82851d9e7b7f48b112c152a92653749",
+        "sha512": "933c77fc69bfb2bae37cc2fe60d3e77185913781d0e5f5ac06ab051bf3a66eabd4d1eb20a84b9689669d86cff20027700f85bd1ede81b31304644faaee8fe7ab"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/XMTApXrU/versions/bmKhElKd/neurolib-0.3.3-1.21.1.jar"
+      ],
+      "fileSize": 97871
+    },
+    {
+      "path": "mods/tracks_plus-1.0.5.jar",
+      "hashes": {
+        "sha1": "87f72a49f53d7cf4202a11e4fc68f9bd18ab2c38",
+        "sha512": "69f8d8cf46ed16cd9b567e3e12a1f07b94dded56a5d236efec13088960dbc1453acbd48811ad620223a923311b53d73cf1ba0a85a0baebacd1c4a6c16c048ab7"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/E8eHF2Yl/versions/cju2ayQC/tracks_plus-1.0.5.jar"
+      ],
+      "fileSize": 610174
     }
   ],
   "overrides": "overrides"
