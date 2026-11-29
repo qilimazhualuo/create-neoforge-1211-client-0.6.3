@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.6.7-client",
+  "versionId": "0.6.8-client",
   "name": "整合包1.21.1",
-  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）。",
+  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）；含 Coastal Waves、Create Structures Arise/Rustic、Mobs TACZ。",
   "dependencies": {
     "minecraft": "1.21.1",
     "neoforge": "21.1.265"
@@ -701,6 +701,50 @@
         "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip"
       ],
       "fileSize": 567387
+    },
+    {
+      "path": "mods/Waves-1.21.x-1.6.jar",
+      "hashes": {
+        "sha1": "744a47559d55f018f3906e3c03617d7f123764c2",
+        "sha512": "8efdaba5838a659b825433e4e701f6cd90d45e49f8a6838a2d83bf271fd055d5fb16f1ee075e0d2ebba4f9013569b33661d1ef40027f7c705f570dba5873108f"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/2ygdYUcf/versions/U5Cx2fXK/Waves-1.21.x-1.6.jar"
+      ],
+      "fileSize": 1322569
+    },
+    {
+      "path": "mods/Create-Structures-Arise-1.21.1-NeoForge-176.49.49.jar",
+      "hashes": {
+        "sha1": "05d47e5f723456ebe2058f39dd6baab1f9516f87",
+        "sha512": "e5864441b5f7ab76841057b269afd52327682aa35119c1346adab02b890b43664b5ffe13519c7f36d2e831b7b3d4d9df4ac9e8032250d704f54faadf957f973b"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/9enMEvoc/versions/bSLlGvYn/Create-Structures-Arise-1.21.1-NeoForge-176.49.49.jar"
+      ],
+      "fileSize": 1843340
+    },
+    {
+      "path": "mods/create_rustic_structures-1.0.1-neoforge-1.21.1.jar",
+      "hashes": {
+        "sha1": "f8f8dea6a23f697c3f27196627bdf77d9147b8e4",
+        "sha512": "75d7a5f6786ca3b7cca6fe0c8ac03abdfcccbc5205ec120f01e37864556ac450a33c23dba75265385dbc6af96a72bfbff4d70aabe1a0c1e6b666654501489f86"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/lmbZMkEZ/versions/d0sTQvqS/create_rustic_structures-1.0.1-neoforge-1.21.1.jar"
+      ],
+      "fileSize": 758491
+    },
+    {
+      "path": "mods/mobstacz-1.1.0-2101.jar",
+      "hashes": {
+        "sha1": "a4c77b23983a9977c75452417d0558f5229a572d",
+        "sha512": "d6c1329bd0b56e2392b0e2753f0fe37f8803283c818ab8a34e75e86f8cfefe05d92b510afdc806711fa7a7af2c858475ca8899f7007ced3ab3387ab2af27e154"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/9569/861/mobstacz-1.1.0-2101.jar"
+      ],
+      "fileSize": 106539
     }
   ],
   "overrides": "overrides"
