@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.6.19-client",
+  "versionId": "0.6.21-client",
   "name": "整合包1.21.1",
-  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）；含 Coastal Waves、Create Structures Arise/Rustic、Mobs TACZ；补 NeuroLib（Mobs TACZ 前置）；含 Create Tracks+ 履带（车轮用航空学）；含 Mouse Tweaks（拖拽转移）；含 Open Together 连开门；补回 Jade 准星信息；含 Create Connected 创意传动；含 Copycats+；含 Ultramarine 中式建筑；含 Aero-Schematic Fix（打字机蓝图按键）；含 MineColonies 王国与殖民地；卸文礼；殖民地袭击可用 Armed Raiders 持枪（服端）；默认隐藏经验等级数字（不挡体温）。",
+  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）；含 Coastal Waves、Create Structures Arise/Rustic、Mobs TACZ；补 NeuroLib（Mobs TACZ 前置）；含 Create Tracks+ 履带（车轮用航空学）；含 Mouse Tweaks（拖拽转移）；含 Open Together 连开门；补回 Jade 准星信息；含 Create Connected 创意传动；含 Copycats+；含 Ultramarine 中式建筑；含 Aero-Schematic Fix（打字机蓝图按键）；含 MineColonies 王国与殖民地；卸文礼；殖民地袭击可用 Armed Raiders 持枪（服端）；默认隐藏经验等级数字（不挡体温）；解绑光影重载/新建路径点快捷键。",
   "dependencies": {
     "minecraft": "1.21.1",
     "neoforge": "21.1.265"
