@@ -20,3 +20,9 @@
 [raid]
 	# 前哨定时袭击：已关，改用 MineColonies 殖民地袭击
 	enabled = false
+
+[worldProtection]
+	# 苦力怕爆炸不破坏方块（仍伤生物）
+	preventCreeperBlockDamage = true
+	# 禁止踩踏耕地（玩家/生物落地跳都拦）
+	preventFarmlandTrample = true
