@@ -16,3 +16,7 @@
 	overrideEnabled = true
 	# 0 = 只要有人睡觉就过夜
 	playersSleepingPercentage = 0
+
+[raid]
+	# 前哨定时袭击：已关，改用 MineColonies 殖民地袭击
+	enabled = false
