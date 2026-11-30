@@ -1,9 +1,9 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.6.19-client",
+  "versionId": "0.6.18-client",
   "name": "整合包1.21.1",
-  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）；含 Coastal Waves、Create Structures Arise/Rustic、Mobs TACZ；补 NeuroLib（Mobs TACZ 前置）；含 Create Tracks+ 履带（车轮用航空学）；含文礼 Civillis；含 Mouse Tweaks（拖拽转移）；含 Open Together 连开门；补回 Jade 准星信息；含 Create Connected 创意传动；含 Copycats+；含 Ultramarine 中式建筑；含 Aero-Schematic Fix（打字机蓝图按键）。",
+  "summary": "以机械动力 (Create) 为核心的 Minecraft 1.21.1 / NeoForge 整合包；含 JEI、土豆大炮扩展、TaCZ 枪械与炮塔、整理/字幕/Always Eat 等、Visual Workbench、Sophisticated Backpacks、JEI++创造页签；补齐四季/温度/GlitchCore 等服务端同款；含 Sodium/Iris（潜水艇客户端硬前置）；含 Coastal Waves、Create Structures Arise/Rustic、Mobs TACZ；补 NeuroLib（Mobs TACZ 前置）；含 Create Tracks+ 履带（车轮用航空学）；含文礼 Civillis；含 Mouse Tweaks（拖拽转移）；含 Open Together 连开门；补回 Jade 准星信息；含 Create Connected 创意传动；含 Copycats+；含 Ultramarine 中式建筑；含 Aero-Schematic Fix（打字机蓝图按键）；含 MineColonies 王国与殖民地。",
   "dependencies": {
     "minecraft": "1.21.1",
     "neoforge": "21.1.265"
@@ -987,6 +987,61 @@
         "https://mediafilez.forgecdn.net/files/9696/788/sentrymechanicalarm-neoforge-1.21.1-1.4.0-alpha.49.jar"
       ],
       "fileSize": 806824
+    },
+    {
+      "path": "mods/minecolonies-1.1.1420-1.21.1.jar",
+      "hashes": {
+        "sha1": "46f43eb5fa9a5164c83e2d18523cce6d4211d15b",
+        "sha512": "6dae3984d1baaab2f322c7b0030c942a4ef85b465bb71e63cb3aa67756f3af7f8ff644cc89349476d6dfb7c2e965258373a03a116e8b7c6b40930df6271cffe3"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/9624/268/minecolonies-1.1.1420-1.21.1.jar"
+      ],
+      "fileSize": 78356166
+    },
+    {
+      "path": "mods/structurize-1.0.840-1.21.1.jar",
+      "hashes": {
+        "sha1": "27988e38773d1ba4945f2e2a29985e23d53efb26",
+        "sha512": "4628b6d2a2df295f3e63331b5e27ba400fb4b0e5e18a74f7c1bd9536fc79d4c4f277712a3ee9e45f7723abf5382d97871bf275d82fd882d94c4f2f42a90495cd"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/9680/37/structurize-1.0.840-1.21.1.jar"
+      ],
+      "fileSize": 1064831
+    },
+    {
+      "path": "mods/blockui-1.0.209-1.21.1.jar",
+      "hashes": {
+        "sha1": "01cba16a7d71521b81d791a07740464e6d70d0a6",
+        "sha512": "4b1795245d3864d66f01145fdf8cd06a9c6893486dafdabf5f3e8090dc1f499d7011163f062dbb733a1a0826340699b656f7e0342ceb523a3780cfa627881ae2"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/7541/336/blockui-1.0.209-1.21.1.jar"
+      ],
+      "fileSize": 468001
+    },
+    {
+      "path": "mods/multipiston-1.2.58-1.21.1.jar",
+      "hashes": {
+        "sha1": "2b63be739da24247328e4052ec91c928230d0390",
+        "sha512": "60007e72516857228c45cbfee14ec18c9c4e89b626ecdd659fff3a146d5dc527d52563645e3348b79820f7eeb0b6d3aeab4394e7b6d6a065666ed04333c05a48"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/7097/877/multipiston-1.2.58-1.21.1.jar"
+      ],
+      "fileSize": 34139
+    },
+    {
+      "path": "mods/domum-ornamentum-1.0.237-snapshot-main.jar",
+      "hashes": {
+        "sha1": "49b92eb1f5b20fb127406fb848a62cb6afdcfea3",
+        "sha512": "f0d56073a6053ff1318701ec1b9bfcb5aae40be658ec6e7cb4211613dfb170288e4cf408c8ff676d5369bf3789492d1a629ba8736422ee8d2fb9fa0d019e9d60"
+      },
+      "downloads": [
+        "https://mediafilez.forgecdn.net/files/9394/376/domum-ornamentum-1.0.237-snapshot-main.jar"
+      ],
+      "fileSize": 1151617
     }
   ],
   "overrides": "overrides"
