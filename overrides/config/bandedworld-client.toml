@@ -1,0 +1,3 @@
+[hud]
+	#Hide the green experience level number so Tough As Nails temperature is visible.
+	hideExperienceLevel = true
